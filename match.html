@@ -29,7 +29,6 @@
   } catch (e) {}
 })();
 </script>
-<script defer async src="https://scripts.qomon.org/forms/v1/setup.js"></script>
 <style>
 :root {
   --ink: #1C3347; --navy: #1F4A6B; --green: #178567; --forest: #123B2E; --mint: #9FD6B8;
@@ -80,7 +79,7 @@ h2.big { font: 400 clamp(32px, 4.2vw, 52px)/1.06 var(--display); }
 .tease .t { display: grid; gap: 16px; }
 .tease h2 { font: 400 clamp(32px, 4.2vw, 52px)/1.06 'Gloock', Georgia, serif; }
 .tease p { font-size: 18px; }
-.reveal { display: grid; gap: 14px; justify-items: center; text-align: center; background: #fff; border-radius: 18px; padding: 34px 26px; box-shadow: 0 14px 34px rgba(31,42,68,.14); cursor: pointer; border: 0; font: inherit; color: inherit; width: 100%; transition: transform .2s; }
+.reveal { display: grid; gap: 14px; justify-items: center; text-align: center; background: #fff; border-radius: 18px; padding: 34px 26px; box-shadow: 0 14px 34px rgba(31,42,68,.14); cursor: pointer; border: 0; font: inherit; color: inherit; width: 100%; transition: transform .2s; text-decoration: none; }
 .reveal:hover { transform: translateY(-3px); }
 .reveal .lbl { font: 400 20px/1 'League Gothic', sans-serif; letter-spacing: .32em; color: var(--m-red); }
 .redact { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
@@ -141,19 +140,6 @@ h2.big { font: 400 clamp(32px, 4.2vw, 52px)/1.06 var(--display); }
 .foot .fine { font-size: 13.5px; }
 @media (max-width: 760px) { .foot .wrap { grid-template-columns: 1fr; } }
 
-/* Pop-up, styled like the next chapter */
-.pop { border: 0; padding: 0; width: min(560px, calc(100% - 32px)); max-height: calc(100% - 32px); border-radius: 18px; background: var(--m-sky); color: var(--m-navy); box-shadow: 0 30px 80px rgba(20,24,40,.45); overflow: auto; }
-.pop::backdrop { background: rgba(31,42,68,.62); }
-.pop .in { position: relative; padding: 46px 34px 30px; display: grid; gap: 16px; text-align: center; }
-.pop .in::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 12px; background: var(--m-red); }
-.pop .x { position: absolute; top: 12px; right: 24px; background: none; border: 0; font: 400 30px/1 var(--body); color: var(--m-navy); cursor: pointer; padding: 4px 8px; }
-.pop .est { font: 400 18px/1 'League Gothic', sans-serif; letter-spacing: .34em; color: var(--m-red); display: flex; gap: 10px; justify-content: center; align-items: center; }
-.pop h2 { font: 400 clamp(34px, 6vw, 46px)/1 'Gloock', Georgia, serif; color: var(--m-red); }
-.pop .rule { width: 70%; max-width: 320px; margin: 0 auto; border-top: 2px solid var(--m-red); border-bottom: 1px solid var(--m-red); height: 4px; }
-.pop p { font-size: 17px; line-height: 1.5; }
-.pop .qomon-form { width: 100%; min-height: 120px; text-align: left; background: #fff; border-radius: 12px; padding: 6px; }
-.pop .alt { font-size: 15px; }
-.pop .alt a { color: var(--m-red); font-weight: 700; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, .reveal { transition: none; } }
 </style>
 </head>
@@ -182,7 +168,7 @@ h2.big { font: 400 clamp(32px, 4.2vw, 52px)/1.06 var(--display); }
       <p class="sub">Texas Voter Project is getting a new name and a fresh start this month. Every dollar you give before the party is doubled and goes straight into the relaunch.</p>
       <div class="btns">
         <a href="#give" class="btn btn-gold">Double my gift</a>
-        <button type="button" class="btn btn-light" data-open-pop>Get the party invite</button>
+        <a href="relaunch#alerts" class="btn btn-light">Get the party invite</a>
       </div>
     </div>
   </section>
@@ -194,11 +180,11 @@ h2.big { font: 400 clamp(32px, 4.2vw, 52px)/1.06 var(--display); }
         <h2 id="tease-h">We're rebranding and relaunching at the end of this month.</h2>
         <p>Same people, same heart, same work, under a name that finally fits what we do.</p>
       </div>
-      <button type="button" class="reveal" data-open-pop aria-label="Sneak peek: sign up for the name reveal party">
+      <a href="relaunch#alerts" class="reveal" aria-label="Sneak peek: sign up for the name reveal party">
         <span class="lbl">Est. 2026 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" style="display:inline-block;vertical-align:-1px;margin:0 6px"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.7 7.3L12 17.8 5.7 21.5l1.7-7.3L2 9.5l7.1-.6z" fill="currentColor"/></svg> Coming soon</span>
         <span class="redact" aria-hidden="true"><span></span><span></span></span>
         <span class="go">Sneak peek &rarr;</span>
-      </button>
+      </a>
     </div>
   </section>
 
@@ -244,7 +230,7 @@ h2.big { font: 400 clamp(32px, 4.2vw, 52px)/1.06 var(--display); }
         <div class="a">
           <p>An organization doesn't pop up in a day. This one grew out of years and years of research, organizing and experiments, and it's honestly hard to say when it started. An official relaunch gives us an anniversary date and a clearer timeline to build from.</p>
           <p>And to everyone in my life who has wondered what it is I actually do: this is your answer. We'd love to have you at the party.</p>
-          <button type="button" class="btn btn-pink" data-open-pop>Get the invite by email and text</button>
+          <a href="relaunch#alerts" class="btn btn-pink">Get the invite by email and text</a>
         </div>
       </details>
 
@@ -299,35 +285,6 @@ h2.big { font: 400 clamp(32px, 4.2vw, 52px)/1.06 var(--display); }
   </div>
 </footer>
 
-<dialog class="pop" id="pop" aria-labelledby="pop-h">
-  <div class="in">
-    <button type="button" class="x" data-close-pop aria-label="Close">&times;</button>
-    <p class="est"><span>Name reveal</span><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.7 7.3L12 17.8 5.7 21.5l1.7-7.3L2 9.5l7.1-.6z" fill="currentColor"/></svg><span>Dec 20</span></p>
-    <h2 id="pop-h">Interested in coming to our name reveal party?</h2>
-    <div class="rule" aria-hidden="true"></div>
-    <p>Sign up for our newsletter and text updates and we'll send you the invite.</p>
-    <div class="qomon-form" data-base_id="b1d6eb6f-c5ad-41b9-a5aa-a072401a11e6"></div>
-    <p class="alt">Prefer texts? <a href="https://form.qomon.org/4054abad-text-alerts-sign-up-texas-voter-project/" target="_blank" rel="noopener">Sign up for text updates</a></p>
-  </div>
-</dialog>
 
-<script>
-(function () {
-  var pop = document.getElementById('pop');
-  if (!pop || typeof pop.showModal !== 'function') return;
-  var KEY = 'tvp-match-pop-seen';
-  function seen() { try { return sessionStorage.getItem(KEY) === '1'; } catch (e) { return false; } }
-  function mark() { try { sessionStorage.setItem(KEY, '1'); } catch (e) {} }
-  function open() { if (!pop.open) { pop.showModal(); mark(); } }
-  document.querySelectorAll('[data-open-pop]').forEach(function (b) { b.addEventListener('click', open); });
-  pop.querySelector('[data-close-pop]').addEventListener('click', function () { pop.close(); });
-  pop.addEventListener('click', function (e) { if (e.target === pop) pop.close(); });
-  var timer = setTimeout(function () { if (!seen()) open(); }, 20000);
-  window.addEventListener('scroll', function onS() {
-    var max = document.documentElement.scrollHeight - window.innerHeight;
-    if (max > 0 && window.scrollY / max > 0.55) { window.removeEventListener('scroll', onS); clearTimeout(timer); if (!seen()) open(); }
-  }, { passive: true });
-})();
-</script>
 </body>
 </html>
