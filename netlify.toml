@@ -15,3 +15,14 @@
   from = "/know-your-ballot"
   to = "/know-your-government"
   status = 301
+
+# Relaunch sponsor page retired (Dec 2026); send old links to the December match page
+[[redirects]]
+  from = "/sponsor"
+  to = "/match"
+  status = 301
+
+[[redirects]]
+  from = "/sponsor.html"
+  to = "/match"
+  status = 301
