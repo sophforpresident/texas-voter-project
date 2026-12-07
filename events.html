@@ -16,8 +16,19 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://texasvoterproject.org/tvp-share-events.jpg?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bevan&family=Ultra&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bevan&family=Ultra&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap">
 <link rel="stylesheet" href="styles.css">
+<style>
+.rr-invite-card { display: grid; justify-items: center; align-content: center; gap: 6px; text-align: center; background: #1F3B2D; color: #F7F3EA; border-radius: 14px; padding: 44px 22px 34px; position: relative; overflow: hidden; text-decoration: none; min-height: 360px; }
+.rr-invite-card::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 10px; background: repeating-linear-gradient(90deg, #B22234 0 32px, #F7F3EA 32px 64px, #93CDEA 64px 96px, #1B2A4A 96px 128px); }
+.rr-invite-card .std { font: 400 clamp(26px, 3.4vw, 36px)/1 'Pinyon Script', cursive; color: #D9C28F; }
+.rr-invite-card .ttl { font: 400 clamp(44px, 6vw, 68px)/1 'Pinyon Script', cursive; color: #fff; }
+.rr-invite-card .rule { width: 70%; height: 1px; background: rgba(147,205,234,.6); margin: 12px auto; }
+.rr-invite-card .dt { font: 500 clamp(20px, 2.4vw, 26px)/1.2 'Cormorant Garamond', Georgia, serif; }
+.rr-invite-card .tm { font: italic 500 17px/1.3 'Cormorant Garamond', Georgia, serif; color: #E9D9B8; }
+.rr-invite-card .pl { font: 600 11.5px/1.5 'Work Sans', sans-serif; letter-spacing: .22em; text-transform: uppercase; margin-top: 6px; }
+</style>
+
 </head>
 <body>
 
@@ -68,14 +79,33 @@
   <!-- UPCOMING -->
   <section class="section bg-cream">
     <div class="container flex-col-center">
-      <span class="eyebrow" style="color:var(--pink);">Upcoming — 2026 Campaign</span>
+      <span class="eyebrow" style="color:var(--pink);">Upcoming</span>
       <h2 class="tvp-h center" style="font-size:clamp(22px,4vw,28px); margin-bottom:12px;">Come find us.</h2>
-      <p class="center" style="color:var(--ink-soft); max-width:600px; margin-bottom:40px;">Activations across registration, education, and turnout — Austin, San Antonio &amp; East Texas, September through November.</p>
+      <p class="center" style="color:var(--ink-soft); max-width:600px; margin-bottom:40px;">What&rsquo;s next for Texas Voter Project, in Austin and beyond.</p>
 
       <a href="https://www.civitech.io/" target="_blank" rel="noopener" style="display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap; margin:-16px 0 36px; text-decoration:none;">
         <span style="font-size:12px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--ink-soft);">Powered by</span>
         <img src="civitech-logo.png" alt="Civitech" width="150" height="17" style="height:17px; width:auto; display:block;">
       </a>
+
+      <div class="feature-event" data-end="2026-12-21T01:00:00Z">
+        <a href="relaunch" class="feature-event-img rr-invite-card" aria-label="Resource the Roots save the date: Sunday, December 20, 4 to 7pm at the Millbrook Estate, Austin">
+          <span class="std">Save the date</span>
+          <span class="ttl">Resource the Roots</span>
+          <span class="rule" aria-hidden="true"></span>
+          <span class="dt">Sunday, the twentieth of December</span>
+          <span class="tm">from four until seven in the evening</span>
+          <span class="pl">The Millbrook Estate &middot; Austin</span>
+        </a>
+        <div class="feature-event-body">
+          <span class="pill-tag" style="background:var(--red); align-self:flex-start;">Save the date · Tickets drop Wed Dec 9</span>
+          <div class="badge-inline" style="color:var(--teal);">Sun Dec 20, 4–7pm — The Millbrook Estate, Austin</div>
+          <h3 class="tvp-h">Resource the Roots: Our Relaunch Party</h3>
+          <p>We&rsquo;re relaunching with a new name and a bigger vision, and we&rsquo;re revealing it at an après-court garden party. Come for The Garden Open, a pickleball tournament with the Zilker Young Neighbors; Seed Round, a live pitch contest; and an after party with a makers market, free drinks and the big reveal.</p>
+          <p style="font-size:13px;">Tickets go on sale Wednesday, December 9. Sign up and we&rsquo;ll text and email you the moment they&rsquo;re live.</p>
+          <div class="cta-row"><a href="relaunch#alerts" class="btn btn-red">Get the ticket alert</a><a href="relaunch" class="btn btn-dark">Save the date</a></div>
+        </div>
+      </div>
 
       <div class="feature-event" data-end="2026-10-28T05:00:00Z">
         <a href="tvp-vote-early-day-perks.jpg" target="_blank" rel="noopener" class="feature-event-img"><img src="tvp-vote-early-day-cover.jpg" alt="Why wait? Austin's I Voted Perks Guide for National Vote Early Day, Tuesday October 27: 47 Austin spots with deals for anyone wearing an I Voted sticker. Early voting 7am to 7pm through Friday October 30." width="1080" height="1350"></a>
