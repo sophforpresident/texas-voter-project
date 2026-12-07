@@ -16,13 +16,13 @@
   to = "/know-your-government"
   status = 301
 
-# Relaunch sponsor page retired (Dec 2026); send old links to the December match page
+# Relaunch sponsor page retired (Dec 2026); send old links to the relaunch page
 [[redirects]]
   from = "/sponsor"
-  to = "/match"
+  to = "/relaunch"
   status = 301
 
 [[redirects]]
   from = "/sponsor.html"
-  to = "/match"
+  to = "/relaunch"
   status = 301
