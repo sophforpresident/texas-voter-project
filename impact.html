@@ -197,6 +197,14 @@ sup { line-height: 0; }
 .sources .wrap { padding-block: 36px 44px; }
 .sources .notes { border-top: 0; padding-top: 6px; }
 .strip sup a, .section sup a { color: var(--pink); text-decoration: none; font-weight: 700; font-size: 11px; }
+
+.funds { width: 100%; border-collapse: collapse; margin-top: 26px; font-size: 15px; }
+.funds th { text-align: left; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--soft); font-weight: 700; padding: 0 12px 8px 0; border-bottom: 2px solid var(--ink); }
+.funds td { padding: 10px 12px 10px 0; border-bottom: var(--rule); vertical-align: top; }
+.funds small { color: var(--soft); font-size: 13px; }
+.funds .amt { text-align: right; white-space: nowrap; padding-right: 0; }
+.funds tfoot td { font-weight: 700; border-bottom: 2px solid var(--ink); }
+.funds-note { font-size: 14px !important; color: var(--soft); margin-top: 10px; }
 /* ===== Editorial refinement (Dec 2026) ===== */
 :root { --serif: 'Fraunces', Georgia, 'Times New Roman', serif; --rule: 1px solid rgba(28,51,71,.18); --paper: #FAF8F4; --line: 1px solid rgba(28,51,71,.18); }
 body { font-size: 17px; }
@@ -272,7 +280,7 @@ h2.big { font-size: clamp(30px, 3.6vw, 46px); line-height: 1.1; }
 @media print {
   @page { size: Letter; margin: 0.5in 0.45in; }
   html, body { font-size: 15px; }
-  .top { position: static; } .top nav, .car-nav, .dl, .close .btns, .foot, .founder .btn { display: none !important; } .print-only { display: block !important; } .sources { break-inside: avoid; } .notes a { display: none; } .sources .wrap { padding-block: 18px 20px !important; } .stories-sec { break-before: page; } .stories-sec .wrap { padding-block: 8px 20px !important; } .stories { gap: 12px !important; } .story { padding-top: 12px !important; gap: 6px !important; } .story h3 { font-size: 22px !important; } .story p { font-size: 14px !important; line-height: 1.5 !important; } .story blockquote { font-size: 17px !important; padding-top: 8px !important; } .carousel { max-width: none !important; } .journey li { padding-bottom: 14px !important; gap: 2px !important; } .journey h3 { font-size: 19px !important; } .journey p { font-size: 14.5px !important; line-height: 1.5 !important; }
+  .top { position: static; } .top nav, .car-nav, .dl, .close .btns, .foot, .founder .btn { display: none !important; } .print-only { display: block !important; } .steward-kick { break-before: page; } .partners-sec { break-before: page; } .funds { break-inside: avoid; font-size: 12.5px; } .funds td { padding: 6px 10px 6px 0; } .funds small { font-size: 11px; } .partners li { padding-block: 6px !important; } .sources { break-inside: avoid; } .notes a { display: none; } .sources .wrap { padding-block: 18px 20px !important; } .stories-sec { break-before: page; } .stories-sec .wrap { padding-block: 8px 20px !important; } .stories { gap: 12px !important; } .story { padding-top: 12px !important; gap: 6px !important; } .story h3 { font-size: 22px !important; } .story p { font-size: 14px !important; line-height: 1.5 !important; } .story blockquote { font-size: 17px !important; padding-top: 8px !important; } .carousel { max-width: none !important; } .journey li { padding-bottom: 14px !important; gap: 2px !important; } .journey h3 { font-size: 19px !important; } .journey p { font-size: 14.5px !important; line-height: 1.5 !important; }
   .stories { display: grid !important; gap: 22px; overflow: visible !important; }
   .story { flex: none !important; }
   h2, h3, .kick { break-after: avoid; } .journey li, .story, .loop li, .partners li, figure, .steward div, .pull { break-inside: avoid; }
@@ -318,7 +326,7 @@ h2.big { font-size: clamp(30px, 3.6vw, 46px); line-height: 1.1; }
       <li><b>21</b> events</li>
       <li>in <b>less than 6 weeks</b></li>
       <li><b>570</b> young Texans<sup><a href="#n1" id="r1">1</a></sup></li>
-      <li>under <b>$20,000</b> in grants and gifts<sup><a href="#n2" id="r2">2</a></sup></li>
+      <li>about <b>$20,000</b> in grants and gifts<sup><a href="#n2" id="r2">2</a></sup></li>
       <li><b>$0</b> spent on salaries <i>(the first thing we want to change)</i></li>
     </ul>
   </div>
@@ -490,7 +498,7 @@ h2.big { font-size: clamp(30px, 3.6vw, 46px); line-height: 1.1; }
   </div>
 </section>
 
-<section class="section">
+<section class="section partners-sec">
   <div class="wrap narrow">
     <p class="kick"><span class="num">07</span>Partners</p>
     <h2 class="big">We&rsquo;re not gatekeepers. We&rsquo;re villagers.</h2>
@@ -498,17 +506,30 @@ h2.big { font-size: clamp(30px, 3.6vw, 46px); line-height: 1.1; }
     <ul class="partners">
       <li><span>Co-hosts and civic partners</span><span>Joy Resistance Network, Radical Registrars, URGE, League of Women Voters Austin, SEAT, Este Poder, Commission Shift, SAAVE TX Education Fund</span></li>
       <li><span>Community and business partners</span><span>Body Art Run Club, East Side Beer Runners, Dogland, The Flock</span></li>
-      <li><span>Funders</span><span>Civic Nation / When We All Vote, Poder Latinx, Planned Parenthood Advocates of Texas, Jolt Initiative</span></li>
-      <li><span>In-kind and capacity partners</span><span>Civitech (BallotReady), Center for Artistic Activism</span></li>
+      <li><span>Funders</span><span>Civic Nation / When We All Vote, Poder Latinx, Center for Artistic Activism, Planned Parenthood Advocates of Texas, Jolt Initiative</span></li>
+      <li><span>In-kind partners</span><span>Civitech (BallotReady)</span></li>
       <li><span>Coalitions</span><span>Texas Election Protection coalition and Texas Youth Power Alliance</span></li>
     </ul>
-    <p class="kick" style="margin-top:24px">Stewardship</p>
+    <p class="kick steward-kick" style="margin-top:24px">Stewardship</p>
     <h3 style="font:500 30px/1.1 var(--serif)">What we did with what we had.</h3>
     <div class="steward">
-      <div><b>Under $20,000</b><span>in grants and gifts, including $18,000 from four funders</span></div>
+      <div><b>About $20,000</b><span>in grants and gifts from five funders and individual donors</span></div>
       <div><b>$0</b><span>spent on salaries, with zero paid staff. <i>That was the hardest part, and it&rsquo;s the first thing we want to change.</i></span></div>
       <div><b>Future Incubator</b><span>our fiscal sponsor, a <span style="white-space:nowrap">501(c)(3)</span></span></div>
     </div>
+    <table class="funds">
+      <thead><tr><th>Source</th><th>What it funded</th><th class="amt">Amount</th></tr></thead>
+      <tbody>
+        <tr><td>Civic Nation / When We All Vote<br><small>Party at the Polls grant</small></td><td>Polling-site pop-ups and Voter Fest</td><td class="amt">$11,500</td></tr>
+        <tr><td>Poder Latinx<br><small>Vote Early Day mini-grant</small></td><td>Voter Fest</td><td class="amt">$5,000</td></tr>
+        <tr><td>Center for Artistic Activism<br><small>Unstoppable Voters cohort grant</small></td><td>Photo booth for events (Howdy Clicks)</td><td class="amt">$2,000</td></tr>
+        <tr><td>Planned Parenthood Advocates of Texas<br><small>Mini-grant</small></td><td>Diners, Dives &amp; VR Drives trivia nights</td><td class="amt">$1,000</td></tr>
+        <tr><td>Jolt Initiative</td><td>Voter Fest</td><td class="amt">$500</td></tr>
+        <tr><td>Individual donors</td><td>General support</td><td class="amt">about $1,800</td></tr>
+      </tbody>
+      <tfoot><tr><td colspan="2">Total</td><td class="amt">about $21,800</td></tr></tfoot>
+    </table>
+    <p class="funds-note">Also in kind: free BallotReady ballot lookup on our website from Civitech (valued at $6,562.50). URGE paid directly for Coffee, Beats &amp; Ballots, which we co-hosted.</p>
   </div>
 </section>
 
@@ -517,7 +538,7 @@ h2.big { font-size: clamp(30px, 3.6vw, 46px); line-height: 1.1; }
     <p class="kick">Notes and sources</p>
     <ol class="notes">
       <li id="n1">Unique attendees recorded in our CRM from event sign-ins, RSVPs and check-ins at 2026 events. Many people who follow our work and come to events are never recorded, so this undercounts our reach. <a href="#r1" aria-label="Back to text">&#8617;</a></li>
-      <li id="n2">Grants per award letters: Civic Nation / When We All Vote, Poder Latinx, Planned Parenthood Advocates of Texas and Jolt Initiative. Individual gifts recorded through Election Day. <a href="#r2" aria-label="Back to text">&#8617;</a></li>
+      <li id="n2">Grants per award letters; individual gifts recorded through Election Day. See the breakdown under Stewardship. <a href="#r2" aria-label="Back to text">&#8617;</a></li>
       <li id="n3">Stockemer, D. and Rocher, F. (2016), on age, political knowledge and electoral turnout. <a href="#r3" aria-label="Back to text">&#8617;</a></li>
       <li id="n4">Putnam, R. D. (2000), <em>Bowling Alone: The Collapse and Revival of American Community</em>. <a href="#r4" aria-label="Back to text">&#8617;</a></li>
       <li id="n5">Texas Election Protection Coalition, 2026 General Election debrief. <a href="#r5" aria-label="Back to text">&#8617;</a></li>
