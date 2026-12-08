@@ -109,6 +109,44 @@ h2.big { font: 400 clamp(30px, 4vw, 48px)/1.08 var(--display); }
 .foot a { text-decoration: none; } .foot a:hover { text-decoration: underline; }
 .foot .fine { font-size: 13.5px; }
 @media (max-width: 760px) { .foot .wrap { grid-template-columns: 1fr; } }
+
+/* Captioned photos */
+.photos figure { display: grid; grid-template-rows: 1fr auto; background: #fff; }
+.photos figcaption { padding: 12px 14px 14px; font-size: 14.5px; line-height: 1.45; border-top: var(--line); }
+.photos figcaption b { display: block; font-size: 12.5px; letter-spacing: .05em; text-transform: uppercase; color: var(--red); margin-bottom: 2px; }
+.photos .wrap { grid-template-columns: repeat(3, 1fr); }
+
+/* Pull line */
+.pull { background: var(--gold); border-top: var(--line); border-bottom: var(--line); }
+.pull .wrap { padding-block: clamp(44px, 6vw, 72px); }
+.pull blockquote { margin: 0 auto; max-width: 30ch; text-align: center; font: 400 clamp(26px, 3.4vw, 42px)/1.15 var(--display); }
+
+/* Theory of change loop */
+.loop { list-style: none; padding: 0; margin-top: 14px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 34px; position: relative; counter-reset: step; }
+.loop li { position: relative; background: #fff; border: var(--line); border-radius: 16px; padding: 22px 20px; display: grid; gap: 6px; align-content: start; counter-increment: step; }
+.loop li::before { content: counter(step); display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: var(--green); color: #fff; font: 400 18px/1 var(--display); }
+.loop li:not(:last-child)::after { content: "→"; position: absolute; right: -28px; top: 50%; transform: translateY(-50%); font: 700 24px/1 var(--body); color: var(--green); }
+.loop h3 { font: 400 22px/1.1 var(--display); }
+.loop p { font-size: 15.5px !important; color: var(--soft); }
+.loop-back { margin-top: 4px; text-align: center; font-weight: 700; color: var(--green); }
+@media (max-width: 900px) { .loop { grid-template-columns: 1fr; gap: 26px; } .loop li:not(:last-child)::after { content: "↓"; right: auto; left: 50%; top: auto; bottom: -26px; transform: translateX(-50%); } }
+
+/* Journey timeline */
+.journey { list-style: none; padding: 0; margin-top: 10px; border-left: 4px solid var(--ink); }
+.journey li { position: relative; padding: 0 0 30px 30px; display: grid; gap: 4px; }
+.journey li:last-child { padding-bottom: 0; }
+.journey li::before { content: ""; position: absolute; left: -12px; top: 4px; width: 20px; height: 20px; border-radius: 50%; background: var(--pink); border: 3px solid var(--ink); }
+.journey .when { font-weight: 700; font-size: 14px; letter-spacing: .05em; text-transform: uppercase; color: var(--red); }
+.journey h3 { font: 400 23px/1.15 var(--display); }
+.journey p { font-size: 16.5px !important; }
+.journey li.next::before { background: var(--gold); }
+
+/* Stewardship */
+.steward { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 8px; }
+.steward div { border: var(--line); border-radius: 14px; padding: 18px 20px; background: #fff; display: grid; gap: 4px; }
+.steward b { font: 400 26px/1.1 var(--display); color: var(--green); }
+.steward span { font-size: 15.5px; }
+@media (max-width: 760px) { .steward { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -151,28 +189,65 @@ h2.big { font: 400 clamp(30px, 4vw, 48px)/1.08 var(--display); }
 
 <section class="photos" aria-label="Photos from 2026 events">
   <div class="wrap">
-    <figure><img src="tvp-photo-ppp-group.jpg" alt="Six young women smiling together at Pinot, Pizza and Politics, one holding a pizza box and ballot worksheets" width="1600" height="1067" loading="lazy"></figure>
-    <figure><img src="tvp-photo-voter-fest-booth.jpg" alt="Friends in Your Vote Is Sexy shirts posing in front of an American flag at Voter Fest" width="734" height="455" loading="lazy"></figure>
-    <figure><img src="tvp-photo-ppp-table.jpg" alt="Young voters filling out ballot research worksheets at a table at Pinot, Pizza and Politics" width="1600" height="1067" loading="lazy"></figure>
-    <p class="credit">Pinot, Pizza &amp; Politics photos by Noah Mack.</p>
+    <figure><img src="tvp-photo-run-to-register.jpg" alt="Runners and a white terrier crowd the photo booth at Run to Register, holding flags and vote signs" width="900" height="547" loading="lazy"><figcaption><b>Run to Register</b>With Body Art Run Club, the post-run hangout came with a voter registration check.</figcaption></figure>
+    <figure><img src="tvp-photo-voter-fest-ep-sign.jpg" alt="A guest at Voter Fest holds a Spanish-language Election Protection hotline sign in the photo booth" width="812" height="693" loading="lazy"><figcaption><b>Voter Fest</b>On the only Saturday of early voting, the photo booth doubled as a lesson in where to call for help at the polls.</figcaption></figure>
+    <figure><img src="tvp-photo-ppp-group.jpg" alt="Six young women smiling together at Pinot, Pizza and Politics, one holding a pizza box and ballot worksheets" width="1600" height="1067" loading="lazy"><figcaption><b>Pinot, Pizza &amp; Politics</b>Friends researching their ballots together, so nobody has to figure it out alone.</figcaption></figure>
+    <p class="credit">Pinot, Pizza &amp; Politics photo by Noah Mack. Voter Fest photo booth by Howdy Clicks.</p>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap narrow">
     <p class="kick">What we did</p>
-    <h2 class="big">We went where young people already are.</h2>
+    <h2 class="big">The power of showing up where people already are.</h2>
     <p>2026 was our first year in the field. Instead of building chapters and asking people to come to us, we brought civic life to the communities young Texans already belong to: bars, trivia nights, run clubs, dog-friendly patios, a dance party and a festival on the only Saturday Austinites could vote early.</p>
     <p>Every event was built around something people already enjoy. Trivia taught how elections work. A photo strip carried the early-voting dates home. A dog selfie got someone to walk past a polling site.</p>
     <p>When guests checked in, we looked up their voter registration. Again and again we found people who had landed on the suspense list without knowing it, and they fixed it on the spot, before it could cause them trouble at the polls.</p>
-    <p>We never chased the biggest registration or turnout numbers. A smaller room where someone comes back next month matters more to us than a big crowd we never see again.</p>
+    <p>We never chased the biggest registration or turnout numbers.</p>
+  </div>
+</section>
+
+<section class="pull" aria-label="What we believe">
+  <div class="wrap">
+    <blockquote>A smaller room where someone comes back next month matters more than a big crowd we never see again.</blockquote>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <p class="kick">How change happens</p>
+    <h2 class="big">Fun first. Then curiosity. Then a habit.</h2>
+    <p class="narrow">Nobody joins a movement because a stranger hands them a clipboard. People come back because they had a good time with people they like, and each visit takes them one step further.</p>
+    <ol class="loop">
+      <li><h3>Show up</h3><p>A trivia night, a run, a dance party or a dog-friendly patio. No politics required to walk in.</p></li>
+      <li><h3>Get curious</h3><p>A question about a race, a worksheet, a registration check at the door.</p></li>
+      <li><h3>Take action</h3><p>Fix a registration, make a plan, research a ballot with friends.</p></li>
+      <li><h3>Vote, and bring someone</h3><p>Then come back next time with a friend who has never been.</p></li>
+    </ol>
+    <p class="loop-back">&#8634; And back to the start, with more people each time.</p>
   </div>
 </section>
 
 <section class="section alt">
+  <div class="wrap narrow">
+    <p class="kick">Our journey</p>
+    <h2 class="big">This started long before 2026.</h2>
+    <ol class="journey">
+      <li><span class="when">Spring 2022</span><h3>Pinot, Pizza &amp; Primaries</h3><p>Ashley offers her home for the first gathering: friends researching their primary ballots together over pizza.</p></li>
+      <li><span class="when">Fall 2022</span><h3>Pinot, Pizza &amp; Politics</h3><p>The gathering grows into a general election tradition. Carly comes for the first time.</p></li>
+      <li><span class="when">2024</span><h3>Texas Voter Project begins</h3><p>Sophia builds an organization around the idea that culture and connection create civic engagement.</p></li>
+      <li><span class="when">Spring 2026</span><h3>Primary season, unfunded</h3><p>Pinot, Pizza &amp; Politics nights and Don't Talk About Politics, run on volunteer energy alone.</p></li>
+      <li><span class="when">Fall 2026</span><h3>21 events in less than six weeks</h3><p>Our first funded season in the field, with 570 young Texans at events across Austin.</p></li>
+      <li class="next"><span class="when">December 20, 2026</span><h3>We relaunch under a new name</h3><p>Because civic life is bigger than the ballot box.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section">
   <div class="wrap">
     <p class="kick">Stories from the field</p>
-    <h2 class="big">One year of numbers can't tell our whole story.</h2>
+    <h2 class="big">The power of long-term trust.</h2>
+    <p class="narrow" style="font-weight:600">One year of numbers can't tell our whole story.</p>
     <div class="narrow" style="max-width:760px; display:grid; gap:16px">
       <p>Pinot, Pizza &amp; Politics is older than Texas Voter Project. Our founder, Sophia DeLoretto-Chudy, started it in the spring of 2022 as Pinot, Pizza &amp; Primaries: friends researching their ballots together over pizza, so nobody had to figure it out alone. It's the clearest example of why she built her own organization around this theory of change instead of going to work for another youth organization.</p>
       <p>What we care about most is slow, long-term trust, and that never fits inside a single year. It shows up in people like Ashley, Carly and Tyler. Their stories are where it begins.</p>
@@ -194,19 +269,19 @@ h2.big { font: 400 clamp(30px, 4vw, 48px)/1.08 var(--display); }
   </div>
 </section>
 
-<section class="section">
+<section class="section alt">
   <div class="wrap narrow">
     <p class="kick">Small and nimble</p>
-    <h2 class="big">Being small let us move fast.</h2>
+    <h2 class="big">The power of a small team.</h2>
     <div class="moments">
-      <p><b>From turnout pop-ups to election protection stations.</b> Our Pups to the Polls pop-ups started as dog-friendly selfie stops at polling sites. When Travis County voters reported during early voting that their printed ballots didn't always match their selections, we turned the pop-ups into election protection stations immediately. We reminded voters to double-check their ballots before and after printing, surveyed voters after they left the polling place and shared the Election Protection hotline, 866-OUR-VOTE.</p>
+      <p><b>From turnout pop-ups to election protection stations.</b> Our Pups to the Polls pop-ups started as dog-friendly selfie stops at polling sites. When Travis County voters reported during early voting that their printed ballots didn't always match their selections, we turned the pop-ups into election protection stations immediately. We reminded voters to double-check their ballots before and after printing, surveyed voters after they left the polling place and shared the Election Protection hotline, 866-OUR-VOTE. The Texas Election Protection Coalition reports that the hotline handled a historic number of calls this cycle.</p>
       <p><b>The long line at South Austin Rec.</b> On the last Friday of early voting we saw long lines at South Austin Recreation Center and set up a pop-up there within hours, with one volunteer and an Instagram story as our only promotion.</p>
       <p><b>Walking students to the polls.</b> When a planned event lost its venue, we turned the slot into pop-up parties beside polling sites while our partners at SEAT walked Austin Community College students over to vote.</p>
     </div>
   </div>
 </section>
 
-<section class="section alt">
+<section class="section">
   <div class="wrap narrow">
     <p class="kick">Partners</p>
     <h2 class="big">We did almost none of this alone.</h2>
@@ -217,6 +292,13 @@ h2.big { font: 400 clamp(30px, 4vw, 48px)/1.08 var(--display); }
       <li><span>In-kind and capacity partners</span><span>Civitech (BallotReady), Center for Artistic Activism</span></li>
       <li><span>Coalitions</span><span>Texas Election Protection coalition and Texas Youth Power Alliance</span></li>
     </ul>
+    <p class="kick" style="margin-top:24px">Stewardship</p>
+    <h3 style="font:400 28px/1.1 var(--display)">Lean by design.</h3>
+    <div class="steward">
+      <div><b>$18,000</b><span>in election-season grants from four funders</span></div>
+      <div><b>$0</b><span>spent on salaries, with zero paid staff</span></div>
+      <div><b>Future Incubator</b><span>our fiscal sponsor, a 501(c)(3)</span></div>
+    </div>
   </div>
 </section>
 
