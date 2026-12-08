@@ -150,6 +150,16 @@ h2.big { font: 400 clamp(30px, 4vw, 48px)/1.08 var(--display); }
 .steward b { font: 400 26px/1.1 var(--display); color: var(--green); }
 .steward span { font-size: 15.5px; }
 @media (max-width: 760px) { .steward { grid-template-columns: 1fr; } }
+
+/* Founder */
+.founder { background: var(--ink); color: #fff; border-top: var(--line); border-bottom: var(--line); }
+.founder .wrap { padding-block: clamp(56px, 7vw, 90px); display: grid; grid-template-columns: 1fr 1.3fr; gap: clamp(28px, 4vw, 56px); align-items: center; }
+.founder img { border: 3px solid #fff; border-radius: 16px; width: 100%; }
+.founder .kick { color: var(--gold); }
+.founder h2 { font: 400 clamp(28px, 3.6vw, 44px)/1.08 var(--display); margin: 10px 0 14px; }
+.founder p { font-size: 17.5px; color: #DCE6EE; margin-bottom: 14px; }
+.founder .btn { margin-top: 6px; }
+@media (max-width: 820px) { .founder .wrap { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -250,13 +260,26 @@ h2.big { font: 400 clamp(30px, 4vw, 48px)/1.08 var(--display); }
   </div>
 </section>
 
+<section class="founder" aria-label="Meet our founder">
+  <div class="wrap">
+    <img src="tvp-about-photo.jpg" alt="Sophia DeLoretto-Chudy working on her undergraduate thesis in 2018" width="820" height="565" loading="lazy">
+    <div>
+      <p class="kick">Meet our founder</p>
+      <h2>Sophia DeLoretto-Chudy</h2>
+      <p>Sophia has spent her career in campaign management, field organizing and voter engagement across several states. Her 2018 honors thesis at the University of Oregon asked why millennials didn't vote in 2016, and found that young people weren't apathetic. They were disconnected from the institutions asking for their vote.</p>
+      <p>She was featured in <em>The Young Vote</em>, a PBS documentary about how young people see voting, and she has spent every year since 2022 bringing friends together to research their ballots.</p>
+      <a href="about.html" class="btn btn-gold">Read Sophia's story</a>
+    </div>
+  </div>
+</section>
+
 <section class="section">
   <div class="wrap">
     <p class="kick">Stories from the field</p>
     <h2 class="big">The power of long-term trust.</h2>
     <p class="narrow" style="font-weight:600">One year of numbers can't tell our whole story.</p>
     <div class="narrow" style="max-width:760px; display:grid; gap:16px">
-      <p>Pinot, Pizza &amp; Politics is older than Texas Voter Project. Our founder, Sophia DeLoretto-Chudy, started it in the spring of 2022 as Pinot, Pizza &amp; Primaries: friends researching their ballots together over pizza, so nobody had to figure it out alone. It's the clearest example of why she built her own organization around this theory of change instead of going to work for another youth organization.</p>
+      <p>Pinot, Pizza &amp; Politics is older than Texas Voter Project. Our founder, <a href="about.html">Sophia DeLoretto-Chudy</a>, started it in the spring of 2022 as Pinot, Pizza &amp; Primaries: friends researching their ballots together over pizza, so nobody had to figure it out alone. It's the clearest example of why she built her own organization around this theory of change instead of going to work for another youth organization.</p>
       <p>What we care about most is slow, long-term trust, and that never fits inside a single year. It shows up in people like Ashley, Carly and Tyler. Their stories are where it begins.</p>
     </div>
     <div class="stories">
