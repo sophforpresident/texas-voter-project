@@ -173,6 +173,22 @@ h2.big { font: 400 clamp(30px, 4vw, 48px)/1.08 var(--display); }
 .founder .btn { margin-top: 6px; }
 @media (max-width: 820px) { .founder .wrap { grid-template-columns: 1fr; } }
 
+
+/* Theory of change */
+sup { line-height: 0; }
+.toc-intro { display: grid; gap: 14px; max-width: 760px; }
+.pillars { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4vw, 48px); margin-top: 18px; }
+.pillars > div { border-top: 2px solid var(--ink); padding-top: 18px; display: grid; gap: 10px; align-content: start; }
+.pillar-label { font-size: 12.5px !important; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--pink); }
+.pillars h3 { font: 500 26px/1.15 var(--serif); }
+.pillars p { font-size: 17px !important; }
+.pillars sup a, .toc-section sup a { color: var(--pink); text-decoration: none; font-weight: 700; }
+.toc-thesis { font-family: var(--serif); font-style: italic; font-size: clamp(21px, 2.2vw, 26px) !important; line-height: 1.35; max-width: 40ch; margin: 18px 0 10px; padding-left: 18px; border-left: 2px solid var(--pink); }
+.path-h { font: 500 24px/1.2 var(--serif); margin-top: 26px; }
+.toc-belief { font-weight: 600; max-width: 60ch; margin-top: 14px; }
+.notes { margin: 18px 0 0; padding: 14px 0 0 18px; border-top: var(--rule); font-size: 13.5px; color: var(--soft); display: grid; gap: 4px; }
+.notes a { color: var(--soft); text-decoration: none; }
+@media (max-width: 760px) { .pillars { grid-template-columns: 1fr; } }
 /* ===== Editorial refinement (Dec 2026) ===== */
 :root { --serif: 'Fraunces', Georgia, 'Times New Roman', serif; --rule: 1px solid rgba(28,51,71,.18); --paper: #FAF8F4; --line: 1px solid rgba(28,51,71,.18); }
 body { font-size: 17px; }
@@ -339,18 +355,44 @@ h2.big { font-size: clamp(30px, 3.6vw, 46px); line-height: 1.1; }
   </div>
 </section>
 
-<section class="section">
+<section class="section toc-section">
   <div class="wrap">
     <p class="kick"><span class="num">02</span>How change happens</p>
-    <h2 class="big">Fun first. Then curiosity. Then a habit.</h2>
-    <p class="narrow">Few people join a movement because a stranger hands them a clipboard. They return because they enjoyed themselves among people they like, and each visit takes them one step further.</p>
+    <h2 class="big">Social capital is civic infrastructure.</h2>
+    <div class="toc-intro">
+      <p>The problem isn't apathy. It's disconnection. Young Texans who have left school are among the least trusting of institutions, the least likely to vote and, increasingly, the most isolated. We see those as one problem, not three: signs of a civil society that has stopped making room for them.</p>
+      <p>Traditional organizing answers with transactions: a registration form, a volunteer shift, a donation ask. That works for people who already feel they belong. For everyone else, it hits a ceiling. People avoid political spaces when they expect conflict, judgment or being made to feel uninformed.</p>
+    </div>
+
+    <div class="pillars">
+      <div>
+        <p class="pillar-label">Political knowledge</p>
+        <h3>Information tells you how.</h3>
+        <p>Research suggests the gap in basic political knowledge between voters under and over 35 explains roughly half of the gap in their turnout.<sup><a href="#n1" id="r1">1</a></sup> Most voter guides start one step too late, comparing candidates before explaining what the office does. We start a level earlier: what a county commissioner controls, what a school board can decide that a legislator can't, and how registration works in a state that makes it uniquely hard.</p>
+      </div>
+      <div>
+        <p class="pillar-label">Social capital</p>
+        <h3>Community tells you why.</h3>
+        <p>Knowledge alone rarely moves someone who doesn't believe their participation matters. What moves people is belonging: trust, shared norms and relationships, the social capital Robert Putnam showed is what brings people out for each other.<sup><a href="#n2" id="r2">2</a></sup> So we go to the third places young people already share, like run clubs, bars and game nights, and make civic life part of them.</p>
+      </div>
+    </div>
+    <p class="toc-thesis">We build both in the same room. Political power comes from social capital, and using that power takes political knowledge.</p>
+
+    <h3 class="path-h">A path, not a transaction</h3>
+    <p class="narrow">No event is an endpoint. Each one is a step on a path that starts somewhere comfortable and can go as far as someone wants to take it.</p>
     <ol class="loop">
-      <li><h3>Show up</h3><p>A trivia night, a group run, a dance party. No political experience required.</p></li>
-      <li><h3>Get curious</h3><p>A question about a race, a ballot worksheet, a registration check at the door.</p></li>
-      <li><h3>Take action</h3><p>Fix a registration, make a plan, research a ballot with friends.</p></li>
-      <li><h3>Vote, and bring someone</h3><p>And return next time with a friend who has never come.</p></li>
+      <li><h3>Attend</h3><p>A trivia night, a group run, a dance party. No political experience required.</p></li>
+      <li><h3>Inquire</h3><p>A question about a race, a ballot worksheet, a registration check at the door.</p></li>
+      <li><h3>Advocate</h3><p>Meet local leaders at a game night, then speak up at city hall or the Capitol.</p></li>
+      <li><h3>Vote</h3><p>In every race on the ballot, then come back next time with a friend.</p></li>
     </ol>
-    <p class="loop-back">Each cycle begins again with more people than the last.</p>
+    <p class="loop-back">For anyone ready to go further, the path continues: host a gathering, volunteer, give, join a board or commission, and eventually run for office.</p>
+
+    <p class="toc-belief">If we want higher participation, we have to build communities people actually want to participate in. Turnout is the natural result.</p>
+    <ol class="notes">
+      <li id="n1">Stockemer, D. and Rocher, F. (2016), on age, political knowledge and electoral turnout. <a href="#r1" aria-label="Back to text">&#8617;</a></li>
+      <li id="n2">Putnam, R. D. (2000), <em>Bowling Alone: The Collapse and Revival of American Community</em>. <a href="#r2" aria-label="Back to text">&#8617;</a></li>
+    </ol>
   </div>
 </section>
 
