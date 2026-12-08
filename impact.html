@@ -79,12 +79,23 @@ h2.big { font: 400 clamp(30px, 4vw, 48px)/1.08 var(--display); }
 .alt { background: var(--skybg); border-top: var(--line); border-bottom: var(--line); }
 
 /* Stories */
-.stories { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 10px; }
-.story { background: #fff; border: var(--line); border-radius: 16px; padding: 26px; display: grid; gap: 12px; align-content: start; }
+.carousel { max-width: 760px; width: 100%; min-width: 0; margin-top: 10px; }
+.stories { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; overscroll-behavior-x: contain; }
+.stories::-webkit-scrollbar { display: none; }
+.story { flex: 0 0 100%; scroll-snap-align: start; background: #fff; border: var(--line); border-radius: 16px; padding: clamp(24px, 3.5vw, 36px); display: grid; gap: 14px; align-content: start; }
+.story h3 { font-size: 30px !important; }
+.story p { font-size: 17.5px !important; }
+.story blockquote { font-size: 24px !important; }
+.car-nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 18px; }
+.car-btn { width: 52px; height: 52px; border-radius: 50%; border: var(--line); background: #fff; color: var(--ink); font: 700 22px/1 var(--body); cursor: pointer; display: grid; place-items: center; transition: background .15s, color .15s; }
+.car-btn:hover:not(:disabled) { background: var(--ink); color: #fff; }
+.car-btn:disabled { opacity: .35; cursor: default; }
+.car-dots { display: flex; gap: 10px; align-items: center; }
+.car-dots button { border: 2px solid var(--ink); background: #fff; border-radius: 999px; padding: 6px 14px; font: 600 14px/1 var(--body); color: var(--ink); cursor: pointer; }
+.car-dots button[aria-current="true"] { background: var(--ink); color: #fff; }
 .story h3 { font: 400 26px/1.1 var(--display); color: var(--red); }
 .story p { font-size: 16.5px; }
 .story blockquote { margin: 4px 0 0; padding-top: 12px; border-top: 2px solid var(--ink); font: 400 20px/1.25 var(--display); color: var(--ink); }
-@media (max-width: 900px) { .stories { grid-template-columns: 1fr; } }
 
 .moments { display: grid; gap: 18px; margin-top: 6px; }
 .moments p b { color: var(--ink); }
@@ -286,22 +297,29 @@ h2.big { font: 400 clamp(30px, 4vw, 48px)/1.08 var(--display); }
     <div class="narrow" style="max-width:760px; display:grid; gap:16px">
       <p>Pinot, Pizza &amp; Politics predates Texas Voter Project, and it is the clearest example of why Sophia built a new organization around this theory of change. The trust it creates grows slowly, over years. Ashley, Carly and Tyler show what that looks like.</p>
     </div>
-    <div class="stories">
-      <article class="story">
+    <div class="carousel" aria-roledescription="carousel" aria-label="Stories from the field">
+      <div class="stories" id="stories" tabindex="0" aria-label="Stories, use arrow keys or buttons to move between them">
+      <article class="story" aria-roledescription="slide" aria-label="1 of 3">
         <h3>Ashley, 35</h3>
         <p>Having never voted, Ashley didn't feel she had any political knowledge to bring to the first Pinot, Pizza &amp; Primaries in 2022. So she offered her home, and by hosting, she ended up taking part. She has voted in every election since.</p>
         <blockquote>&ldquo;I will genuinely never not vote again in my life.&rdquo;</blockquote>
       </article>
-      <article class="story">
+      <article class="story" aria-roledescription="slide" aria-label="2 of 3">
         <h3>Carly, 32</h3>
         <p>Carly first came in fall 2022. This October, she wrote to say it changed the way she votes and that she now gets everyone around her to research and vote in local elections. Those people will never appear on our sign-in sheets, and that ripple is the goal.</p>
         <blockquote>&ldquo;Your magic is spreading.&rdquo;</blockquote>
       </article>
-      <article class="story">
+      <article class="story" aria-roledescription="slide" aria-label="3 of 3">
         <h3>Tyler, 31</h3>
         <p>Tyler had never voted. At first, he said he didn't think his vote mattered. Given space to be honest, he admitted he didn't feel he knew enough. He had missed the 2026 registration deadline, but we invited him anyway, with no pressure to participate. Within minutes, he asked for his own worksheet and began researching the city council candidates in his district.</p>
         <blockquote>&ldquo;Thank you for inviting me. I learned a lot.&rdquo;</blockquote>
       </article>
+    </div>
+      <div class="car-nav">
+        <button class="car-btn" id="car-prev" aria-label="Previous story">&larr;</button>
+        <div class="car-dots" id="car-dots"><button aria-current="true">Ashley</button><button>Carly</button><button>Tyler</button></div>
+        <button class="car-btn" id="car-next" aria-label="Next story">&rarr;</button>
+      </div>
     </div>
   </div>
 </section>
@@ -365,5 +383,22 @@ h2.big { font: 400 clamp(30px, 4vw, 48px)/1.08 var(--display); }
   </div>
 </footer>
 
+
+<script>
+(function(){
+  var track=document.getElementById('stories'); if(!track) return;
+  var slides=track.querySelectorAll('.story'), dots=document.querySelectorAll('#car-dots button');
+  var prev=document.getElementById('car-prev'), next=document.getElementById('car-next'), cur=0;
+  function go(n){ n=Math.max(0,Math.min(slides.length-1,n)); track.scrollTo({left:slides[n].offsetLeft-track.offsetLeft,behavior:'smooth'}); }
+  function update(){ var w=track.clientWidth+20; cur=Math.round(track.scrollLeft/w);
+    dots.forEach(function(d,i){ d.setAttribute('aria-current', i===cur?'true':'false'); });
+    prev.disabled=cur===0; next.disabled=cur===slides.length-1; }
+  prev.addEventListener('click',function(){go(cur-1);}); next.addEventListener('click',function(){go(cur+1);});
+  dots.forEach(function(d,i){ d.addEventListener('click',function(){go(i);}); });
+  track.addEventListener('keydown',function(e){ if(e.key==='ArrowRight'){e.preventDefault();go(cur+1);} if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1);} });
+  var t; track.addEventListener('scroll',function(){ clearTimeout(t); t=setTimeout(update,60); });
+  update();
+})();
+</script>
 </body>
 </html>
