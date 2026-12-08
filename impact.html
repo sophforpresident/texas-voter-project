@@ -191,6 +191,12 @@ sup { line-height: 0; }
 .notes { margin: 18px 0 0; padding: 14px 0 0 18px; border-top: var(--rule); font-size: 13.5px; color: var(--soft); display: grid; gap: 4px; }
 .notes a { color: var(--soft); text-decoration: none; }
 @media (max-width: 760px) { .pillars { grid-template-columns: 1fr; } }
+
+.pull-attr { text-align: center; margin-top: 14px; font-size: 13px !important; letter-spacing: .12em; text-transform: uppercase; color: var(--soft); }
+.sources { border-top: var(--rule); }
+.sources .wrap { padding-block: 36px 44px; }
+.sources .notes { border-top: 0; padding-top: 6px; }
+.strip sup a, .section sup a { color: var(--pink); text-decoration: none; font-weight: 700; font-size: 11px; }
 /* ===== Editorial refinement (Dec 2026) ===== */
 :root { --serif: 'Fraunces', Georgia, 'Times New Roman', serif; --rule: 1px solid rgba(28,51,71,.18); --paper: #FAF8F4; --line: 1px solid rgba(28,51,71,.18); }
 body { font-size: 17px; }
@@ -266,7 +272,7 @@ h2.big { font-size: clamp(30px, 3.6vw, 46px); line-height: 1.1; }
 @media print {
   @page { size: Letter; margin: 0.5in 0.45in; }
   html, body { font-size: 15px; }
-  .top { position: static; } .top nav, .car-nav, .dl, .close .btns, .foot, .founder .btn { display: none !important; } .print-only { display: block !important; } .stories-sec { break-before: page; } .stories-sec .wrap { padding-block: 8px 20px !important; } .stories { gap: 12px !important; } .story { padding-top: 12px !important; gap: 6px !important; } .story h3 { font-size: 22px !important; } .story p { font-size: 14px !important; line-height: 1.5 !important; } .story blockquote { font-size: 17px !important; padding-top: 8px !important; } .carousel { max-width: none !important; } .journey li { padding-bottom: 14px !important; gap: 2px !important; } .journey h3 { font-size: 19px !important; } .journey p { font-size: 14.5px !important; line-height: 1.5 !important; }
+  .top { position: static; } .top nav, .car-nav, .dl, .close .btns, .foot, .founder .btn { display: none !important; } .print-only { display: block !important; } .sources { break-inside: avoid; } .notes a { display: none; } .sources .wrap { padding-block: 18px 20px !important; } .stories-sec { break-before: page; } .stories-sec .wrap { padding-block: 8px 20px !important; } .stories { gap: 12px !important; } .story { padding-top: 12px !important; gap: 6px !important; } .story h3 { font-size: 22px !important; } .story p { font-size: 14px !important; line-height: 1.5 !important; } .story blockquote { font-size: 17px !important; padding-top: 8px !important; } .carousel { max-width: none !important; } .journey li { padding-bottom: 14px !important; gap: 2px !important; } .journey h3 { font-size: 19px !important; } .journey p { font-size: 14.5px !important; line-height: 1.5 !important; }
   .stories { display: grid !important; gap: 22px; overflow: visible !important; }
   .story { flex: none !important; }
   h2, h3, .kick { break-after: avoid; } .journey li, .story, .loop li, .partners li, figure, .steward div, .pull { break-inside: avoid; }
@@ -311,8 +317,8 @@ h2.big { font-size: clamp(30px, 3.6vw, 46px); line-height: 1.1; }
     <ul>
       <li><b>21</b> events</li>
       <li>in <b>less than 6 weeks</b></li>
-      <li><b>570</b> young Texans</li>
-      <li>under <b>$20,000</b> in grants and gifts</li>
+      <li><b>570</b> young Texans<sup><a href="#n1" id="r1">1</a></sup></li>
+      <li>under <b>$20,000</b> in grants and gifts<sup><a href="#n2" id="r2">2</a></sup></li>
       <li><b>$0</b> spent on salaries <i>(the first thing we want to change)</i></li>
     </ul>
   </div>
@@ -324,7 +330,7 @@ h2.big { font-size: clamp(30px, 3.6vw, 46px); line-height: 1.1; }
     <div class="letter-body">
       <p>Dear friends,</p>
       <p>2026 was Texas Voter Project's first full season in the field. With no paid staff and a handful of election grants, we spent less than six weeks bringing civic life into the places young Texans already gather, and we came away with something more durable than a turnout number: relationships.</p>
-      <p>We set out to reach young people who have left school and are tired of transactional politics. What we found confirmed what I have believed since my first years of organizing: young people are not apathetic. They are looking for a community worth showing up for, and for the knowledge to take part with confidence.</p>
+      <p>We set out to reach young people who have left school and are tired of transactional politics. What we found confirmed what I have believed since my first years of organizing: young people are looking for a community worth showing up for, and for the knowledge to take part with confidence.</p>
       <p>This report shares how we work, the people who keep coming back, and what comes next. The election is over, but the work is year-round. On December 20, we relaunch under a new name, because civic life is bigger than the ballot box.</p>
       <p>With gratitude,</p>
       <p class="sig">Sophia DeLoretto-Chudy</p>
@@ -346,7 +352,7 @@ h2.big { font-size: clamp(30px, 3.6vw, 46px); line-height: 1.1; }
   <div class="wrap narrow">
     <p class="kick"><span class="num">01</span>What we did</p>
     <h2 class="big">The power of showing up where people already are.</h2>
-    <p>2026 was our first year in the field. Instead of building chapters and asking people to come to us, we brought civic life into the communities young Texans already belong to: bars, trivia nights, run clubs, dog-friendly patios, a dance party, and a festival on the only Saturday of early voting in Austin.</p>
+    <p>Instead of building chapters and asking people to come to us, we brought civic life into the communities young Texans already belong to: bars, trivia nights, run clubs, dog-friendly patios, a dance party, and a festival on the only Saturday of early voting in Austin.</p>
     <p>Each format did quiet civic work. Trivia nights taught how voter registration works in Texas, from the deadlines to why registering here is uniquely difficult. A photo strip carried the early-voting dates home. And our Run to the Polls challenge had runners finding polling locations and sharing them with their own networks on social media.</p>
     <p>At event check-ins, we looked up guests' voter registration status. Again and again, we found people who had been placed on the suspense list without knowing it, and they corrected it on the spot, before it could cause problems at the polls.</p>
     <p>Our work is about building culture and community, not extracting numbers for reports.</p>
@@ -356,6 +362,7 @@ h2.big { font-size: clamp(30px, 3.6vw, 46px); line-height: 1.1; }
 <section class="pull" aria-label="What we believe">
   <div class="wrap">
     <blockquote>A smaller room where someone brings a friend to our next event drives our work more than a big crowd we&rsquo;ll never see again.</blockquote>
+    <p class="pull-attr">Sophia DeLoretto-Chudy, Founder and Executive Director</p>
   </div>
 </section>
 
@@ -364,7 +371,7 @@ h2.big { font-size: clamp(30px, 3.6vw, 46px); line-height: 1.1; }
     <p class="kick"><span class="num">02</span>How change happens</p>
     <h2 class="big">Social capital is civic infrastructure.</h2>
     <div class="toc-intro">
-      <p>The problem isn't apathy. It's disconnection. Young Texans who have left school are among the least trusting of institutions, the least likely to vote and, increasingly, the most isolated. We see those as one problem, not three: signs of a civil society that has stopped making room for them.</p>
+      <p>The problem isn't apathy. It's disconnection. Young Texans who have left school are less likely to trust institutions, less likely to vote and increasingly isolated. We see those as one problem, not three: signs of a civil society that has stopped making room for them.</p>
       <p>Too much of the field answers with transactions: a registration form, a door knock, a donation ask. Traditional strategies and rigid annual reporting requirements reward what is easy to count, so organizations measure what they can extract from people rather than what they build with them. That works for people who already feel they belong. Everyone else falls through the gaps, especially young people who avoid political spaces because they expect conflict, judgment or being made to feel uninformed.</p>
     </div>
 
@@ -372,18 +379,18 @@ h2.big { font-size: clamp(30px, 3.6vw, 46px); line-height: 1.1; }
       <div>
         <p class="pillar-label">Political knowledge</p>
         <h3>Information tells you how.</h3>
-        <p>Research suggests the gap in basic political knowledge between voters under and over 35 explains roughly half of the gap in their turnout.<sup><a href="#n1" id="r1">1</a></sup> Most voter guides start one step too late, comparing candidates before explaining what the office does. We start a level earlier: what a county commissioner controls, what a school board can decide that a legislator can't, and how registration works in a state that makes it uniquely hard.</p>
+        <p>Research suggests the gap in basic political knowledge between voters under and over 35 explains roughly half of the gap in their turnout.<sup><a href="#n3" id="r3">3</a></sup> Most voter guides start one step too late, comparing candidates before explaining what the office does. We start a level earlier: what a county commissioner controls, what a school board can decide that a legislator can't, and how registration works in a state that makes it uniquely hard.</p>
       </div>
       <div>
         <p class="pillar-label">Social capital</p>
         <h3>Community tells you why.</h3>
-        <p>Knowledge alone rarely moves someone who doesn't believe their participation matters. What moves people is belonging: trust, shared norms and relationships, the social capital Robert Putnam showed is what brings people out for each other.<sup><a href="#n2" id="r2">2</a></sup> So we go to the third places young people already share, like run clubs, bars and game nights, and make civic life part of them.</p>
+        <p>Knowledge alone rarely moves someone who doesn't believe their participation matters. What moves people is belonging: trust, shared norms and relationships, the social capital Robert Putnam showed is what brings people out for each other.<sup><a href="#n4" id="r4">4</a></sup> So we go to the third places young people already share, like run clubs, bars and game nights, and make civic life part of them.</p>
       </div>
     </div>
     <p class="toc-thesis">We build both in the same room. Political power comes from social capital, and using that power takes political knowledge.</p>
 
     <h3 class="path-h">Filling the gaps others miss</h3>
-    <p class="narrow">Our method is simple to say and hard to do: identify the problems young Texans actually face, then design creative, culturally responsive solutions to them. Registration in Texas is confusing, so we built trivia nights that teach it. Young people don't know where to vote, so a run challenge had them finding polling places and sharing them with their friends. Young voters rarely get to know the people on their ballot, so our Don't Talk About Politics game nights put city council candidates and young voters at the same table. Going forward, they'll bring young people face to face with their newly elected officials. Being small and unbound by rigid reporting formulas lets us test, learn and change course in days, not grant cycles.</p>
+    <p class="narrow">Our method: identify the problems young Texans actually face, then design creative, culturally responsive solutions to them. Registration in Texas is confusing, so we built trivia nights that teach it. Young people don't know where to vote, so a run challenge had them finding polling places and sharing them with their friends. Young voters rarely get to know the people on their ballot, so our Don't Talk About Politics game nights put city council candidates and young voters at the same table. Going forward, they'll bring young people face to face with their newly elected officials. Being small and unbound by rigid reporting formulas lets us test, learn and change course in days, not grant cycles.</p>
 
     <h3 class="path-h">A path, not a transaction</h3>
     <p class="narrow">No event is an endpoint. Each one is a step on a path that starts somewhere comfortable and can go as far as someone wants to take it.</p>
@@ -396,10 +403,7 @@ h2.big { font-size: clamp(30px, 3.6vw, 46px); line-height: 1.1; }
     <p class="loop-back">For anyone ready to go further, the path continues: host a gathering, volunteer, give, join a board or commission, and eventually run for office.</p>
 
     <div class="hypothesis"><p class="pillar-label">Our hypothesis</p><p>Voting is a natural byproduct of higher civic participation. If we want more young Texans at the polls, we have to build communities they actually want to participate in.</p></div>
-    <ol class="notes">
-      <li id="n1">Stockemer, D. and Rocher, F. (2016), on age, political knowledge and electoral turnout. <a href="#r1" aria-label="Back to text">&#8617;</a></li>
-      <li id="n2">Putnam, R. D. (2000), <em>Bowling Alone: The Collapse and Revival of American Community</em>. <a href="#r2" aria-label="Back to text">&#8617;</a></li>
-    </ol>
+
   </div>
 </section>
 
@@ -479,7 +483,7 @@ h2.big { font-size: clamp(30px, 3.6vw, 46px); line-height: 1.1; }
     <p class="kick"><span class="num">06</span>Small and nimble</p>
     <h2 class="big">The power of a small team.</h2>
     <div class="moments">
-      <p><b>From turnout pop-ups to election protection stations.</b> Our Pups to the Polls pop-ups began as dog-friendly selfie stops at polling sites. When Travis County voters reported during early voting that their printed ballots didn't always match their selections, we immediately turned the pop-ups into election protection stations. Volunteers reminded voters to check their ballots before and after printing, surveyed voters as they left and shared the Election Protection hotline, 866-OUR-VOTE, which the Texas Election Protection Coalition reports handled a historic number of calls this cycle.</p>
+      <p><b>From turnout pop-ups to election protection stations.</b> Our Pups to the Polls pop-ups began as dog-friendly selfie stops at polling sites. When Travis County voters reported during early voting that their printed ballots didn't always match their selections, we immediately turned the pop-ups into election protection stations. Volunteers reminded voters to check their ballots before and after printing, surveyed voters as they left and shared the Election Protection hotline, 866-OUR-VOTE, which the Texas Election Protection Coalition reports handled a historic number of calls this cycle.<sup><a href="#n5" id="r5">5</a></sup></p>
       <p><b>The long line at South Austin Rec.</b> On the last Friday of early voting, we spotted long lines at South Austin Recreation Center and had a pop-up running within hours, staffed by one volunteer and promoted with a single Instagram story.</p>
       <p><b>Walking students to the polls.</b> When a planned event lost its venue, we converted the slot into pop-up parties beside polling sites while our partners at SEAT walked Austin Community College students to vote.</p>
     </div>
@@ -505,6 +509,19 @@ h2.big { font-size: clamp(30px, 3.6vw, 46px); line-height: 1.1; }
       <div><b>$0</b><span>spent on salaries, with zero paid staff. <i>That was the hardest part, and it&rsquo;s the first thing we want to change.</i></span></div>
       <div><b>Future Incubator</b><span>our fiscal sponsor, a <span style="white-space:nowrap">501(c)(3)</span></span></div>
     </div>
+  </div>
+</section>
+
+<section class="sources" aria-label="Notes and sources">
+  <div class="wrap">
+    <p class="kick">Notes and sources</p>
+    <ol class="notes">
+      <li id="n1">Unique attendees recorded in our CRM from event sign-ins, RSVPs and check-ins at 2026 events. Many people who follow our work and come to events are never recorded, so this undercounts our reach. <a href="#r1" aria-label="Back to text">&#8617;</a></li>
+      <li id="n2">Grants per award letters: Civic Nation / When We All Vote, Poder Latinx, Planned Parenthood Advocates of Texas and Jolt Initiative. Individual gifts recorded through Election Day. <a href="#r2" aria-label="Back to text">&#8617;</a></li>
+      <li id="n3">Stockemer, D. and Rocher, F. (2016), on age, political knowledge and electoral turnout. <a href="#r3" aria-label="Back to text">&#8617;</a></li>
+      <li id="n4">Putnam, R. D. (2000), <em>Bowling Alone: The Collapse and Revival of American Community</em>. <a href="#r4" aria-label="Back to text">&#8617;</a></li>
+      <li id="n5">Texas Election Protection Coalition, 2026 General Election debrief. <a href="#r5" aria-label="Back to text">&#8617;</a></li>
+    </ol>
   </div>
 </section>
 
