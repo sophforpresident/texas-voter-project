@@ -264,7 +264,7 @@ h2.big { font-size: clamp(30px, 3.6vw, 46px); line-height: 1.1; }
 @media print {
   @page { size: Letter; margin: 0.5in 0.45in; }
   html, body { font-size: 15px; }
-  .top { position: static; } .top nav, .car-nav, .dl, .close .btns, .foot, .founder .btn { display: none !important; } .print-only { display: block !important; } .journey li { padding-bottom: 14px !important; gap: 2px !important; } .journey h3 { font-size: 19px !important; } .journey p { font-size: 14.5px !important; line-height: 1.5 !important; }
+  .top { position: static; } .top nav, .car-nav, .dl, .close .btns, .foot, .founder .btn { display: none !important; } .print-only { display: block !important; } .stories-sec { break-before: page; } .stories-sec .wrap { padding-block: 8px 20px !important; } .stories { gap: 12px !important; } .story { padding-top: 12px !important; gap: 6px !important; } .story h3 { font-size: 22px !important; } .story p { font-size: 14px !important; line-height: 1.5 !important; } .story blockquote { font-size: 17px !important; padding-top: 8px !important; } .carousel { max-width: none !important; } .journey li { padding-bottom: 14px !important; gap: 2px !important; } .journey h3 { font-size: 19px !important; } .journey p { font-size: 14.5px !important; line-height: 1.5 !important; }
   .stories { display: grid !important; gap: 22px; overflow: visible !important; }
   .story { flex: none !important; }
   h2, h3, .kick { break-after: avoid; } .journey li, .story, .loop li, .partners li, figure, .steward div, .pull { break-inside: avoid; }
@@ -437,7 +437,7 @@ h2.big { font-size: clamp(30px, 3.6vw, 46px); line-height: 1.1; }
 </section>
 
 
-<section class="section">
+<section class="section stories-sec">
   <div class="wrap">
     <p class="kick"><span class="num">05</span>Stories from the field</p>
     <h2 class="big">The power of long-term trust.</h2>
