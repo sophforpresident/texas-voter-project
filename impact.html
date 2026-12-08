@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 Impact Report — Texas Voter Project</title>
+<meta name="description" content="Culture and connection create civic engagement. How Texas Voter Project reached 570 young Texans in less than six weeks in 2026.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Texas Voter Project">
+<meta property="og:title" content="2026 Impact Report — Texas Voter Project">
+<meta property="og:description" content="Culture and connection create civic engagement. How we reached 570 young Texans in less than six weeks.">
+<meta property="og:url" content="https://texasvoterproject.org/impact">
+<meta property="og:image" content="https://texasvoterproject.org/tvp-share-community.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://texasvoterproject.org/tvp-share-community.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ultra&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap">
+<style>
+:root {
+  --ink: #1C3347; --navy: #1F4A6B; --green: #178567; --mint: #9FD6B8; --sky: #8EC3E6;
+  --pink: #F33663; --red: #AB1337; --gold: #FFD037; --white: #fff; --soft: #4C6578;
+  --mintbg: #E2EFE6; --skybg: #E4ECF8; --cream: #FBF6EC;
+  --display: 'Ultra', Georgia, serif; --body: 'Work Sans', system-ui, -apple-system, sans-serif;
+  --line: 3px solid var(--ink);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--white); color: var(--ink); font: 400 17px/1.6 var(--body); -webkit-font-smoothing: antialiased; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+h1, h2, h3 { margin: 0; font-weight: 400; text-wrap: balance; }
+p, ul { margin: 0; }
+.wrap { width: 100%; max-width: 1200px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+.narrow { max-width: 760px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; font: 700 15.5px/1 var(--body); padding: 15px 26px; border: 0; border-radius: 999px; text-decoration: none; transition: filter .15s; cursor: pointer; }
+.btn:hover { filter: brightness(.92); }
+.btn-pink { background: var(--pink); color: #fff; } .btn-gold { background: var(--gold); color: var(--ink); } .btn-light { background: #fff; color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+:focus-visible { outline: 3px solid var(--pink); outline-offset: 3px; }
+.kick { font-weight: 700; font-size: 14px; letter-spacing: .04em; text-transform: uppercase; }
+h2.big { font: 400 clamp(30px, 4vw, 48px)/1.08 var(--display); }
+
+/* Header */
+.top { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: var(--line); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; height: 76px; }
+.logo img { width: 88px; }
+.top nav { display: flex; align-items: center; gap: 26px; }
+.top nav a:not(.btn) { font-weight: 600; font-size: 15px; text-decoration: none; }
+.top nav a:not(.btn):hover { text-decoration: underline; text-underline-offset: 4px; }
+.top .btn { padding: 11px 18px; font-size: 14.5px; }
+@media (max-width: 880px) { .top nav a:not(.btn) { display: none; } .logo img { width: 74px; } .top .wrap { height: 64px; } }
+
+/* Hero */
+.hero { background: var(--cream); border-bottom: var(--line); }
+.hero .wrap { padding-block: clamp(60px, 8vw, 104px); display: grid; gap: 22px; }
+.hero .kick { color: var(--red); }
+.hero h1 { font: 400 clamp(38px, 5.4vw, 72px)/1.03 var(--display); max-width: 16ch; }
+.hero h1 span { color: var(--green); }
+.hero p { font-size: clamp(18px, 1.8vw, 21px); font-weight: 500; max-width: 52ch; color: var(--soft); }
+
+/* Numbers strip (kept small on purpose) */
+.strip { background: var(--ink); color: #fff; border-bottom: var(--line); }
+.strip ul { list-style: none; padding: 18px 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 34px; font-size: 15px; font-weight: 500; }
+.strip b { color: var(--gold); font-weight: 700; }
+
+/* Photo row */
+.photos .wrap { padding-block: clamp(36px, 5vw, 56px); display: grid; grid-template-columns: 1.3fr 1fr 1.3fr; gap: 16px; }
+.photos figure { margin: 0; border: var(--line); border-radius: 14px; overflow: hidden; }
+.photos img { width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.photos .credit { grid-column: 1 / -1; font-size: 13px; color: var(--soft); }
+@media (max-width: 760px) { .photos .wrap { grid-template-columns: 1fr; } }
+
+/* Text sections */
+.section .wrap { padding-block: clamp(56px, 7vw, 90px); display: grid; gap: 20px; }
+.section .kick { color: var(--green); }
+.section p { font-size: 18px; }
+.alt { background: var(--skybg); border-top: var(--line); border-bottom: var(--line); }
+
+/* Stories */
+.stories { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 10px; }
+.story { background: #fff; border: var(--line); border-radius: 16px; padding: 26px; display: grid; gap: 12px; align-content: start; }
+.story h3 { font: 400 26px/1.1 var(--display); color: var(--red); }
+.story p { font-size: 16.5px; }
+@media (max-width: 900px) { .stories { grid-template-columns: 1fr; } }
+
+.moments { display: grid; gap: 18px; margin-top: 6px; }
+.moments p b { color: var(--ink); }
+
+/* Partners */
+.partners { list-style: none; padding: 0; border-top: 2px solid var(--ink); }
+.partners li { display: grid; grid-template-columns: 220px 1fr; gap: 18px; padding: 14px 0; border-bottom: 2px solid var(--ink); font-size: 16.5px; }
+.partners li span:first-child { font-weight: 700; }
+@media (max-width: 700px) { .partners li { grid-template-columns: 1fr; gap: 4px; } }
+
+/* Closing */
+.close { background: var(--green); color: #fff; }
+.close .wrap { padding-block: clamp(60px, 8vw, 100px); display: grid; gap: 20px; }
+.close h2 { font: 400 clamp(30px, 4vw, 50px)/1.06 var(--display); max-width: 18ch; }
+.close p { font-size: 18px; font-weight: 500; max-width: 56ch; }
+.close .btns { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 6px; }
+
+/* Footer */
+.foot { background: var(--ink); color: #C7D6E2; }
+.foot .wrap { padding-block: 56px; display: grid; grid-template-columns: 1.2fr 2fr 1fr; gap: 32px; }
+.foot h2 { font: 400 22px/1.2 var(--display); color: #fff; margin-bottom: 8px; }
+.foot nav { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px 24px; align-content: start; }
+.foot a { text-decoration: none; } .foot a:hover { text-decoration: underline; }
+.foot .fine { font-size: 13.5px; }
+@media (max-width: 760px) { .foot .wrap { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="index.html" class="logo"><img src="tvp-logo.png" alt="Texas Voter Project home" width="140" height="104"></a>
+    <nav aria-label="Main">
+      <a href="events.html">Events</a>
+      <a href="get-involved.html">Get Involved</a>
+      <a href="why-we-exist.html">Why We Exist</a>
+      <a href="research.html">Research</a>
+      <a href="about.html">About</a>
+      <a href="match.html" class="btn btn-pink">Help us relaunch</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="kick">2026 Impact Report</p>
+    <h1>Culture and connection <span>create civic engagement.</span></h1>
+    <p>Young Texans who have left school aren't apathetic. Most of them are disconnected. In 2026 we met them where they already spend their time and put real political knowledge inside things they actually enjoy.</p>
+  </div>
+</section>
+
+<div class="strip" role="region" aria-label="2026 at a glance">
+  <div class="wrap">
+    <ul>
+      <li><b>21</b> events</li>
+      <li>in <b>less than 6 weeks</b></li>
+      <li><b>570</b> young Texans</li>
+      <li>under <b>$20,000</b> in grants</li>
+      <li><b>$0</b> spent on salaries</li>
+    </ul>
+  </div>
+</div>
+
+<section class="photos" aria-label="Photos from 2026 events">
+  <div class="wrap">
+    <figure><img src="tvp-photo-ppp-group.jpg" alt="Six young women smiling together at Pinot, Pizza and Politics, one holding a pizza box and ballot worksheets" width="1600" height="1067" loading="lazy"></figure>
+    <figure><img src="tvp-photo-voter-fest-booth.jpg" alt="Friends in Your Vote Is Sexy shirts posing in front of an American flag at Voter Fest" width="734" height="455" loading="lazy"></figure>
+    <figure><img src="tvp-photo-ppp-table.jpg" alt="Young voters filling out ballot research worksheets at a table at Pinot, Pizza and Politics" width="1600" height="1067" loading="lazy"></figure>
+    <p class="credit">Pinot, Pizza &amp; Politics photos by Noah Mack.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap narrow">
+    <p class="kick">What we did</p>
+    <h2 class="big">We went where young people already are.</h2>
+    <p>2026 was our first year in the field. Instead of building chapters and asking people to come to us, we brought civic life to the communities young Texans already belong to: bars, trivia nights, run clubs, dog-friendly patios, a dance party and a festival on the only Saturday Austinites could vote early.</p>
+    <p>Every event was built around something people already enjoy. Trivia taught how elections work. A photo strip carried the early-voting dates home. A dog selfie got someone to walk past a polling site.</p>
+    <p>When guests checked in, we looked up their voter registration. Again and again we found people who had landed on the suspense list without knowing it, and they fixed it on the spot, before it could cause them trouble at the polls.</p>
+    <p>We never chased the biggest registration or turnout numbers. A smaller room where someone comes back next month matters more to us than a big crowd we never see again.</p>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <p class="kick">Stories from the field</p>
+    <h2 class="big">The clearest evidence is the people who keep coming back.</h2>
+    <p class="narrow" style="max-width:760px">Pinot, Pizza &amp; Politics is the event our whole approach is built around: friends research their ballot together over pizza, so nobody has to figure it out alone. All three of these people came through it.</p>
+    <div class="stories">
+      <article class="story">
+        <h3>Ashley, 35</h3>
+        <p>Ashley came to her first Pinot, Pizza &amp; Politics before the 2022 primaries, when Texas Voter Project was still only an idea. She had never voted. She has voted in every election since.</p>
+      </article>
+      <article class="story">
+        <h3>Carly, 32</h3>
+        <p>Carly came to that same first night in 2022. This October she texted to say it had changed the way she votes, and that she's now making everyone around her research and vote locally. None of those people will ever show up on our sign-in sheets, and that ripple is the goal.</p>
+      </article>
+      <article class="story">
+        <h3>Tyler, 31</h3>
+        <p>Tyler had never voted. When we asked why, he said he didn't feel he knew enough. We invited him anyway, with no pressure to participate. A few minutes in, he asked for his own worksheet and started researching the city council candidates in his district.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap narrow">
+    <p class="kick">Small and nimble</p>
+    <h2 class="big">Being small let us move fast.</h2>
+    <div class="moments">
+      <p><b>From turnout pop-ups to election protection stations.</b> Our Pups to the Polls pop-ups started as dog-friendly selfie stops at polling sites. When Travis County voters reported during early voting that their printed ballots didn't always match their selections, we turned the pop-ups into election protection stations within days, reminding voters to double-check their ballots before and after printing.</p>
+      <p><b>The long line at South Austin Rec.</b> On the last Friday of early voting we saw long lines at South Austin Recreation Center and set up a pop-up there within hours, with one volunteer and an Instagram story as our only promotion.</p>
+      <p><b>Walking students to the polls.</b> When a planned event lost its venue, we turned the slot into pop-up parties beside polling sites while our partners at SEAT walked ACC students over to vote.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap narrow">
+    <p class="kick">Partners</p>
+    <h2 class="big">We did almost none of this alone.</h2>
+    <ul class="partners">
+      <li><span>Co-hosts and civic partners</span><span>Joy Resistance Network, Radical Registrars, URGE, League of Women Voters Austin, SEAT, Este Poder, Commission Shift, SAAVE TX Education Fund</span></li>
+      <li><span>Community and business partners</span><span>Body Art Run Club, East Side Beer Runners, Dogland, The Flock</span></li>
+      <li><span>Funders</span><span>Civic Nation / When We All Vote, Poder Latinx, Planned Parenthood Advocates of Texas, Jolt Initiative</span></li>
+      <li><span>In-kind and capacity partners</span><span>Civitech (BallotReady and RunningMate), Center for Artistic Activism</span></li>
+      <li><span>Coalitions</span><span>Texas Election Protection coalition and Texas Youth Power Alliance</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="close">
+  <div class="wrap">
+    <p class="kick">What's next</p>
+    <h2>The election is over. The work is year-round.</h2>
+    <p>Election grants ended on Election Day, but the relationships that make the next election easier are built in between. On December 20 we relaunch under a new name, because civic life is bigger than the ballot box.</p>
+    <div class="btns">
+      <a href="match.html" class="btn btn-gold">Help fund the relaunch</a>
+      <a href="relaunch.html" class="btn btn-light">Join us December 20</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div><h2>Texas Voter Project</h2><p class="fine">A fiscally sponsored project of Future Incubator, a 501(c)(3). EIN 33-3913132.</p></div>
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a><a href="events.html">Events</a>
+      <a href="get-involved.html">Get Involved</a><a href="why-we-exist.html">Why We Exist</a>
+      <a href="research.html">Research</a><a href="about.html">About</a>
+      <a href="donate.html">Donate</a><a href="shop.html">Shop</a>
+    </nav>
+    <div><p>info@texasvoterproject.org</p><p class="fine">&copy; 2026 Texas Voter Project</p></div>
+  </div>
+</footer>
+
+</body>
+</html>
