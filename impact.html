@@ -256,7 +256,9 @@ h2.big { font-size: clamp(30px, 3.6vw, 46px); line-height: 1.1; }
 .partners { border-top: 2px solid var(--ink); }
 .partners li { border-bottom: var(--rule); }
 .steward div { border: 0; border-top: 2px solid var(--ink); border-radius: 0; padding: 16px 0 0; background: transparent; }
-.steward b { color: var(--ink); font-size: 30px; }
+.steward b { color: var(--ink); font-size: clamp(22px, 2.3vw, 28px); line-height: 1.15; white-space: nowrap; }
+.steward div { align-content: start; gap: 8px; }
+.steward span { line-height: 1.5; }
 /* close */
 .close { background: var(--ink); }
 .close .kick { color: #fff; opacity: .75; }
@@ -501,7 +503,7 @@ h2.big { font-size: clamp(30px, 3.6vw, 46px); line-height: 1.1; }
     <div class="steward">
       <div><b>Under $20,000</b><span>in grants and gifts, including $18,000 from four funders</span></div>
       <div><b>$0</b><span>spent on salaries, with zero paid staff. <i>That was the hardest part, and it&rsquo;s the first thing we want to change.</i></span></div>
-      <div><b>Future Incubator</b><span>our fiscal sponsor, a 501(c)(3)</span></div>
+      <div><b>Future Incubator</b><span>our fiscal sponsor, a <span style="white-space:nowrap">501(c)(3)</span></span></div>
     </div>
   </div>
 </section>
