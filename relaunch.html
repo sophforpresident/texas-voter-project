@@ -109,6 +109,22 @@ section.block .wrap { padding-top: clamp(56px, 7vw, 90px); padding-bottom: clamp
 .vend p { color: var(--mist); max-width: 620px; font-size: 15px; }
 .vend .links { display: flex; flex-wrap: wrap; gap: 14px 26px; }
 
+
+/* Support 2027 */
+.give-intro { margin-top: 18px; max-width: 720px; display: grid; gap: 12px; }
+.give-intro h3 { font: 700 clamp(30px, 3.4vw, 42px)/1.05 var(--cond); font-variation-settings: "wdth" 87.5; letter-spacing: -.02em; color: var(--cream); }
+.give-intro p { color: var(--mist); font-size: 15.5px; }
+.funds { margin-top: 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px; }
+.fund { display: grid; gap: 14px; align-content: start; border-top: 1px solid rgba(201,211,179,.35); padding-top: 20px; }
+.fund .goal { font: 700 clamp(34px, 3.6vw, 46px)/1 var(--cond); font-variation-settings: "wdth" 87.5; color: var(--cream); }
+.fund h4 { margin: 0; font: 400 13px/1.4 var(--wide); letter-spacing: .12em; text-transform: uppercase; color: var(--sage); }
+.fund p { color: var(--mist); font-size: 15px; }
+.fund ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.fund li { display: flex; justify-content: space-between; gap: 14px; border-bottom: 1px solid rgba(201,211,179,.2); padding-bottom: 8px; font-size: 14.5px; color: var(--mist); }
+.fund li b { font-weight: 400; color: var(--cream); white-space: nowrap; }
+.fund .btn { justify-self: start; font-size: 16px; padding: 15px 22px; }
+@media (max-width: 960px) { .funds { grid-template-columns: 1fr; gap: 40px; } }
+
 /* Footer */
 .foot { background: var(--deep); }
 .foot .wrap { padding-top: 44px; padding-bottom: 44px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 22px; font-size: 13px; color: var(--mist); }
@@ -181,6 +197,53 @@ section.block .wrap { padding-top: clamp(56px, 7vw, 90px); padding-bottom: clamp
         </div>
       </div>
       <p class="note">Every guest needs a party ticket, including pickleball and pitch players. Team fees cover your spot in the contest only.</p>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section class="block" id="support" aria-labelledby="support-h">
+    <div class="wrap">
+      <h2 id="support-h" class="sh">Can't come? Support 2027</h2>
+      <div class="give-intro">
+        <h3>Here's what the (re)launch is raising for.</h3>
+        <p>Every dollar from the party goes toward two new projects for the 2027 legislative session, plus the costs of relaunching itself. Give to whichever one you want to grow.</p>
+      </div>
+      <div class="funds">
+        <div class="fund">
+          <h4>Hire a Policy Director</h4>
+          <p class="goal">$15,000</p>
+          <p>Our first Policy Director will spend the session at the Capitol: tracking the bills that shape young Texans' lives, explaining them in plain language, and bringing young people to hearings and Youth Capitol Takeover.</p>
+          <ul>
+            <li><span>One month of salary</span><b>$3,000</b></li>
+            <li><span>The full session, January to May</span><b>$15,000</b></li>
+          </ul>
+          <a class="btn" href="https://texas-voter-project.raiselysite.com/?source=Relaunch%20Policy%20Director">Fund the role</a>
+        </div>
+        <div class="fund">
+          <h4>Pilot a new civics tool</h4>
+          <p class="goal">$10,000</p>
+          <p>The Lege Fantasy League turns the Texas Legislature into a fantasy sports season. Players draft real lawmakers, score points as their bills move, and learn how a bill becomes law by following it all session.</p>
+          <ul>
+            <li><span>First $5,000: build the app</span><b>$5,000</b></li>
+            <li><span>Next $5,000: draft day launch party and recruiting players</span><b>$5,000</b></li>
+          </ul>
+          <a class="btn" href="https://texas-voter-project.raiselysite.com/lege-fantasy-league?source=Relaunch%20Page">Back the League</a>
+        </div>
+        <div class="fund">
+          <h4>Help us (re)launch</h4>
+          <p class="goal">Any amount</p>
+          <p>Smaller gifts cover the costs of the relaunch itself, so every ticket and gift above goes further.</p>
+          <ul>
+            <li><span>Our new logo</span><b>$150</b></li>
+            <li><span>The photo booth</span><b>$175</b></li>
+            <li><span>Invitations and party design</span><b>$375</b></li>
+            <li><span>New merch</span><b>$1,118</b></li>
+            <li><span>Pizza for everyone</span><b>$1,750</b></li>
+          </ul>
+          <a class="btn" href="https://texas-voter-project.raiselysite.com/relaunch?source=Relaunch%20Costs">Chip in</a>
+        </div>
+      </div>
     </div>
   </section>
 
