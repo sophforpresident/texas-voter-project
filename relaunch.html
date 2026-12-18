@@ -118,6 +118,14 @@ section.block .wrap { padding-top: clamp(56px, 7vw, 90px); padding-bottom: clamp
 .tier li { font: 700 clamp(20px, 2vw, 24px)/1.2 var(--cond); font-variation-settings: "wdth" 87.5; color: var(--cream); }
 @media (max-width: 860px) { .hosts { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 520px) { .hosts { grid-template-columns: 1fr; } }
+.gardeners { margin-top: 44px; border-top: 1px solid rgba(201,211,179,.35); padding-top: 18px; display: grid; gap: 14px; }
+.gardeners h3 { margin: 0; font: 400 13px/1.4 var(--wide); letter-spacing: .12em; text-transform: uppercase; color: var(--sage); }
+.gardeners p.sub { color: var(--mist); font-size: 15px; max-width: 720px; }
+.gardeners ul { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px 34px; }
+.gardeners li { font: 700 clamp(18px, 1.8vw, 21px)/1.3 var(--cond); font-variation-settings: "wdth" 87.5; color: var(--cream); }
+.gardeners li span { display: block; font: 300 13px/1.4 var(--wide); color: var(--mist); }
+@media (max-width: 860px) { .gardeners ul { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .gardeners ul { grid-template-columns: 1fr; } }
 .give-intro { margin-top: 18px; max-width: 720px; display: grid; gap: 12px; }
 .give-intro h3 { font: 700 clamp(30px, 3.4vw, 42px)/1.05 var(--cond); font-variation-settings: "wdth" 87.5; letter-spacing: -.02em; color: var(--cream); }
 .give-intro p { color: var(--mist); font-size: 15.5px; }
@@ -222,6 +230,24 @@ section.block .wrap { padding-top: clamp(56px, 7vw, 90px); padding-bottom: clamp
         <div class="tier"><h3>Beekeeper</h3><ul><li>Robert Vargas</li></ul></div>
         <div class="tier"><h3>Groundskeepers</h3><ul><li>Stanley Chan</li><li>Antonio Lucciola</li><li>Thanh Nguyen</li><li>Anonymous</li></ul></div>
         <div class="tier"><h3>Common Ground</h3><ul><li>Noah Aptekar</li><li>Ray Palmer</li></ul></div>
+      </div>
+      <div class="gardeners">
+        <h3>Gardeners</h3>
+        <p class="sub">The makers, vendors and local businesses who are giving back to make this party grow.</p>
+        <ul>
+          <li>Show Me Pizza<span>Pizza</span></li>
+          <li>Tiny Truck Music<span>DJs</span></li>
+          <li>Howdy Clicks<span>Photo booth</span></li>
+          <li>MK Tattoos<span>Tattoos</span></li>
+          <li>Pickled Patterns<span>Tarot and astrology</span></li>
+          <li>Mōtus Chiropractic<span>Spinal alignment checks</span></li>
+          <li>Joy Resistance Network<span>Merch and craftivism</span></li>
+          <li>Queeriosities<span>Hand-printed goods and oddities</span></li>
+          <li>Welded by Haley<span>Permanent jewelry</span></li>
+          <li>Jarin Lilian Art<span>Art prints and stationery</span></li>
+          <li>Matcha Mouth<span>Matcha and hot cocoa</span></li>
+          <li>INFINITELY You<span>Body products</span></li>
+        </ul>
       </div>
     </div>
   </section>
