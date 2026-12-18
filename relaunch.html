@@ -111,6 +111,13 @@ section.block .wrap { padding-top: clamp(56px, 7vw, 90px); padding-bottom: clamp
 
 
 /* Support 2027 */
+.hosts { margin-top: 36px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 34px; }
+.tier { border-top: 1px solid rgba(201,211,179,.35); padding-top: 18px; display: grid; gap: 10px; align-content: start; }
+.tier h3 { margin: 0; font: 400 13px/1.4 var(--wide); letter-spacing: .12em; text-transform: uppercase; color: var(--sage); }
+.tier ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.tier li { font: 700 clamp(20px, 2vw, 24px)/1.2 var(--cond); font-variation-settings: "wdth" 87.5; color: var(--cream); }
+@media (max-width: 860px) { .hosts { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .hosts { grid-template-columns: 1fr; } }
 .give-intro { margin-top: 18px; max-width: 720px; display: grid; gap: 12px; }
 .give-intro h3 { font: 700 clamp(30px, 3.4vw, 42px)/1.05 var(--cond); font-variation-settings: "wdth" 87.5; letter-spacing: -.02em; color: var(--cream); }
 .give-intro p { color: var(--mist); font-size: 15.5px; }
@@ -198,6 +205,24 @@ section.block .wrap { padding-top: clamp(56px, 7vw, 90px); padding-bottom: clamp
         </div>
       </div>
       <p class="note">Every guest needs a party ticket, including pickleball and pitch players. Team fees cover your spot in the contest only.</p>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section class="block" id="hosts" aria-labelledby="hosts-h">
+    <div class="wrap">
+      <h2 id="hosts-h" class="sh">Our host committee</h2>
+      <div class="give-intro">
+        <h3>Thank you to the people who planted the first seeds.</h3>
+        <p>This party, and everything we're building in 2027, is possible because of their early generosity.</p>
+      </div>
+      <div class="hosts">
+        <div class="tier"><h3>Estate Planners</h3><ul><li>Alexandra Greenwood</li><li>Sam Harper</li></ul></div>
+        <div class="tier"><h3>Beekeeper</h3><ul><li>Robert Vargas</li></ul></div>
+        <div class="tier"><h3>Groundskeepers</h3><ul><li>Stanley Chan</li><li>Antonio Lucciola</li><li>Thanh Nguyen</li><li>Anonymous</li></ul></div>
+        <div class="tier"><h3>Common Ground</h3><ul><li>Noah Aptekar</li><li>Ray</li></ul></div>
+      </div>
     </div>
   </section>
 
