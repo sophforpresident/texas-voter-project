@@ -186,7 +186,7 @@ table.rt .pts{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-siz
 .civic .fine{font-size:12px;color:#9fb6c4;margin-top:6px}
 .res{display:none;margin-top:24px}
 .res.show{display:block}
-.sb{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.sb{display:grid;grid-template-columns:1fr;gap:14px}
 .sbx{background:#fff;color:var(--ink);border-radius:12px;padding:18px}
 .sbx .lab{font-family:'Barlow Condensed',sans-serif;font-weight:800;text-transform:uppercase;color:var(--denim)}
 .sbx .tot{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:56px;line-height:1;color:var(--teal)}
@@ -264,7 +264,7 @@ footer{background:#08131a;color:#7f98a6;font-size:13px;text-align:center;padding
     <span class="kicker">Season 1 &middot; Draft opens January 2027</span>
     <h1>Lege Fantasy League <span>2027</span></h1>
     <div class="sub">Draft the Texas Legislature. Score as bills move.</div>
-    <p>A free fantasy league for young Texans. Draft any of the 181 state legislators, earn points as their bills move through the session, and speak up to the two who represent you.</p>
+    <p>A free fantasy league for young Texans. Draft any of the 181 state legislators, earn points as their bills move through the session, and learn how a bill really becomes law.</p>
     <div class="ctas"><a class="btn btn-y" href="#draft">Try a Mock Draft</a><a class="btn btn-o" href="https://texas-voter-project.raiselysite.com/lege-fantasy-league?source=lege-fantasy-league" target="_blank" rel="noopener">Back the League</a></div>
   </div>
   <div class="match">
@@ -280,7 +280,6 @@ footer{background:#08131a;color:#7f98a6;font-size:13px;text-align:center;padding
       <div class="mrow"><span>Rep. Workman</span><span class="p">22</span><span class="pos">HOUSE</span><span class="p">18</span><span class="r">Rep. Ortega</span></div>
       <div class="mrow"><span>Sen. Calderón</span><span class="p">31</span><span class="pos s">SENATE</span><span class="p">25</span><span class="r">Sen. Hartley</span></div>
       <div class="mrow"><span>Rep. Nguyen</span><span class="p">12</span><span class="pos">HOUSE</span><span class="p">9</span><span class="r">Rep. Bauer</span></div>
-      <div class="mrow"><span>Civic pts</span><span class="p" style="color:var(--pink)">22</span><span class="pos" style="background:var(--pink)">CIVIC</span><span class="p" style="color:var(--pink)">22</span><span class="r">Civic pts</span></div>
     </div>
   </div>
 </div></header>
@@ -310,7 +309,7 @@ footer{background:#08131a;color:#7f98a6;font-size:13px;text-align:center;padding
     <div class="sechead"><h2 class="sec">Latest Bill News</h2><span class="sample">Sample data</span></div>
     <div class="news">
       <div class="ni"><div class="av" style="background:var(--red)">RC</div><div><div class="meta"><b>Sen. Ray Calderón</b> &middot; SD-00 &middot; 12 min ago <span class="tag t-pass">Passed Senate</span></div><h4>SB 000 clears the Senate floor, heads to the House</h4><p>Calderón owners pick up 5 points. The bill now needs a House committee hearing to keep scoring.</p></div></div>
-      <div class="ni"><div class="av" style="background:var(--teal)">DW</div><div><div class="meta"><b>Rep. Dana Workman</b> &middot; HD-00 &middot; 1 hr ago <span class="tag t-hear">Hearing set</span></div><h4>Three Workman bills get a committee hearing Tuesday</h4><p>Each hearing is worth 2 points. Constituents can email Workman through the app before the hearing.</p></div></div>
+      <div class="ni"><div class="av" style="background:var(--teal)">DW</div><div><div class="meta"><b>Rep. Dana Workman</b> &middot; HD-00 &middot; 1 hr ago <span class="tag t-hear">Hearing set</span></div><h4>Three Workman bills get a committee hearing Tuesday</h4><p>Each hearing is worth 2 points. Hearings are open to the public.</p></div></div>
       <div class="ni"><div class="av" style="background:var(--denim)">TB</div><div><div class="meta"><b>Rep. Tess Bauer</b> &middot; HD-00 &middot; 3 hr ago <span class="tag t-dead">Dead</span></div><h4>HB 000 misses its committee deadline</h4><p>Most bills die in committee without ever getting a vote. Bauer owners may want to check the waiver wire.</p></div></div>
       <div class="ni"><div class="av" style="background:var(--pink)">LH</div><div><div class="meta"><b>Sen. Lou Hartley</b> &middot; SD-00 &middot; 5 hr ago <span class="tag t-cmte">Out of committee</span></div><h4>Bipartisan bill voted out of committee 7&ndash;2</h4><p>Hartley's co-authored bill moves to the Senate floor calendar. +3 points.</p></div></div>
     </div>
@@ -331,19 +330,12 @@ footer{background:#08131a;color:#7f98a6;font-size:13px;text-align:center;padding
     <div class="mybox">
       <div class="cond" style="font-weight:800;font-size:20px;color:#fff">My Roster</div>
       <div id="slots"></div>
-      <div class="civic">
-        <div class="cond" style="font-weight:800;font-size:17px;color:var(--pink)">Civic points (in-app emails)</div>
-        <label><input type="checkbox" data-pts="3"> Emailed my state rep about one of their bills (+3)</label>
-        <label><input type="checkbox" data-pts="3"> Emailed my state senator about one of their bills (+3)</label>
-        <div class="fine">Only emails sent through the app count, only to your own two legislators, up to one scored email per legislator per week. Civic points are scored separately from your roster.</div>
-      </div>
       <button class="btn btn-y" id="runBtn" style="width:100%;margin-top:14px" disabled>Draft 3 to start</button>
     </div>
   </div>
   <div class="res" id="res">
     <div class="sb">
       <div class="sbx"><div class="lab">Roster points</div><div class="tot" id="rt">0</div><div id="rows"></div></div>
-      <div class="sbx c"><div class="lab" style="color:var(--pink)">Civic points</div><div class="tot" id="ct">0</div><p style="font-size:14px;margin-top:12px">Scored separately, so there's never a points reason to push a bill you disagree with. They reward speaking up to the people who represent you.</p></div>
     </div>
     <div class="lesson" id="lesson"></div>
   </div>
@@ -357,8 +349,8 @@ footer{background:#08131a;color:#7f98a6;font-size:13px;text-align:center;padding
       <p style="font-size:12px;color:var(--denim);margin:10px 0 0">Draft values. What a bill says never affects its score.</p>
     </div>
     <div class="card"><h3>Roster rules</h3>
-      <div class="kv"><span>Draft pool</span><b>181</b></div><div class="kv"><span>House members</span><b>150</b></div><div class="kv"><span>Senators</span><b>31</b></div><div class="kv"><span>Freshman slot (required)</span><b>1</b></div><div class="kv"><span>Scored emails per legislator</span><b>1/wk</b></div><div class="kv"><span>Entry fee</span><b>$0</b></div>
-      <p style="font-size:12px;color:var(--denim);margin:10px 0 0">Civic points come only from in-app emails to your own state rep and senator.</p>
+      <div class="kv"><span>Draft pool</span><b>181</b></div><div class="kv"><span>House members</span><b>150</b></div><div class="kv"><span>Senators</span><b>31</b></div><div class="kv"><span>Freshman slot (required)</span><b>1</b></div><div class="kv"><span>League size</span><b>Up to 12</b></div><div class="kv"><span>Entry fee</span><b>$0</b></div>
+      <p style="font-size:12px;color:var(--denim);margin:10px 0 0">Free to play. Players compete in leagues with friends.</p>
     </div>
     <div class="card"><h3>Important dates</h3>
       <div class="dt"><span class="d">Nov 9</span><span>Bill filing opened (2026)</span></div>
@@ -379,7 +371,7 @@ footer{background:#08131a;color:#7f98a6;font-size:13px;text-align:center;padding
   <div class="fgrid">
     <div class="fg"><h4>Meets people where they are</h4><p>Plenty of young Texans already follow a fantasy league. We use that habit to teach how a bill becomes law, reaching people long past graduation.</p></div>
     <div class="fg"><h4>Nonpartisan by design</h4><p>Scoring follows the process, not the politics. Players can draft any legislator from either party and win.</p></div>
-    <div class="fg"><h4>Builds real relationships</h4><p>Players only email their own legislators, through the app. Freshmen earn 1.5x points, so players follow the new members who are still building their networks and want to hear from constituents.</p></div>
+    <div class="fg"><h4>Puts new faces on the map</h4><p>Freshmen earn 1.5x points, so players get to know the new members: who they are, what committees they sit on and what bills they file.</p></div>
     <div class="fg"><h4>Built to last</h4><p>Built by the developer of Govvy, a civic transparency app. Players can dig deeper on Govvy with a free trial for the length of the session.</p></div>
   </div>
   <div class="fgrid">
@@ -397,7 +389,7 @@ footer{background:#08131a;color:#7f98a6;font-size:13px;text-align:center;padding
   <div class="meas">
     <div><b>Players</b>Sign-ups, and the share who are 18&ndash;35</div>
     <div><b>Knowledge</b>Pre- and post-season quiz on how the Legislature works</div>
-    <div><b>Civic actions</b>In-app emails to players' own legislators</div>
+    <div><b>Engagement</b>Weekly active players and bills followed</div>
     <div><b>Retention</b>Players still active at sine die</div>
     <div><b>Relationships</b>Legislators who attend a district meetup</div>
   </div>
@@ -464,9 +456,8 @@ run.onclick=()=>{
     const el=document.createElement('div');el.className='lrow';
     el.innerHTML=`<div class="ln"><span>${l.name}${l.fr?' (freshman &times;1.5)':''}</span><span>${r.pts} pts</span></div><div class="funnel">${r.c.map(v=>`<div><i style="width:0"></i><span>${v}</span></div>`).join('')}</div><div class="lg">${STG.map(s=>`<span>${s.k}</span>`).join('')}</div>`;
     rows.appendChild(el);setTimeout(()=>el.querySelectorAll('.funnel i').forEach((x,k)=>x.style.width=(r.c[0]?r.c[k]/r.c[0]*100:0)+'%'),60)});
-  let cv=0;document.querySelectorAll('.civic input:checked').forEach(c=>cv+=+c.dataset.pts);
-  document.getElementById('rt').textContent=tot;document.getElementById('ct').textContent=cv;
-  document.getElementById('lesson').innerHTML=`<b>Final:</b> your roster filed ${f} bills. ${law} became law (${f?Math.round(law/f*100):0}%). ${cm} never made it out of committee. Committees are where most bills live or die, and where a constituent's voice matters most.`;
+  document.getElementById('rt').textContent=tot;
+  document.getElementById('lesson').innerHTML=`<b>Final:</b> your roster filed ${f} bills. ${law} became law (${f?Math.round(law/f*100):0}%). ${cm} never made it out of committee. Committees are where most bills live or die, and where public hearings happen.`;
   run.textContent='Run it again';res.scrollIntoView({behavior:'smooth',block:'start'});
 };
 document.getElementById('copyBtn').onclick=async e=>{try{await navigator.clipboard.writeText('sophia@texasvoterproject.org');e.target.textContent='Copied'}catch(x){e.target.textContent='Select to copy'}setTimeout(()=>e.target.textContent='Copy email',2000)};
